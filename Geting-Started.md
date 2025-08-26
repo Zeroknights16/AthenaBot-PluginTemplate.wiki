@@ -187,7 +187,3 @@ example_2: undefined,
 ```
 
 ---
-
-✅ You’re now ready to build your own plugin!
-
----
