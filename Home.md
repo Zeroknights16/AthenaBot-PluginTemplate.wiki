@@ -1,6 +1,6 @@
 ## 👋 Welcome!
 
-This wiki is your guide to creating plugins for AthenaBot. Here, you’ll find everything you need to get started.
+This wiki is your guide to creating plugins for AthenaBot. Here, you’ll find everything you need to get started.  
 Use the navigation bar on the right to browse through our documentation.
 
 
