@@ -79,7 +79,7 @@ module.exports = class test extends plugin {
 
 `(i)` The `heart` object is your access point to the Developer API (logging, configs, utils, etc.).
 
-#### Class Constructor
+### Class Constructor
 ```js
 super(heart, { name: 'test', author: 'Zeroknights', version: '1.0.0', priority: 0, dependencies: ['core'], softDependencies: [], nodeDependencies: [], channels: [] });
 ```
@@ -93,7 +93,7 @@ super(heart, { name: 'test', author: 'Zeroknights', version: '1.0.0', priority: 
 * **channels:** Please keep this list empty. Custom plugins currently do not support the channel configuration.
 
 ㅤ
-#### Config Constructor
+### Config Constructor
 If your plugin does not offer a config you can delete the following code snippet from your plugin template.
 ```js
 const helloConfig = new this.heart.core.discord.core.config.interface(
