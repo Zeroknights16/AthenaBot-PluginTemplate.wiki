@@ -29,12 +29,8 @@ AthenaBot/
 │   │   └── src/
 ```
 
-
 ㅤ
-## 2. Understanding the template
-
-
-
+## 2. Understanding the Plugin Template
 ### Main File
 Below you can see the entry point of your plugin. This example was taken from the template itself. We'll be going step by step through the whole `main.js` file.
 
@@ -83,9 +79,76 @@ module.exports = class test extends plugin {
 
 `(i)` The `heart` object is your access point to the Developer API (logging, configs, utils, etc.).
 
-ㅤYouasf
+#### Class Constructor
+```js
+super(heart, { name: 'test', author: 'Zeroknights', version: '1.0.0', priority: 0, dependencies: ['core'], softDependencies: [], nodeDependencies: [], channels: [] });
+```
+* **Name:** Your plugin name. Make sure this is a unique plugin name.
+* **Author:** Your username.
+* **Version:** Your plugin version.
+* **Priority:** The higher the number, the earlier your plugin will be loaded. This is useful if your plugin is a dependency of another plugin and needs to be loaded first. Be careful though, as incorrect usage can break the bot.
+* **Dependencies:** List of plugin dependencies required for this plugin to run. All plugins depend on the core plugin. If one of the listed plugins is not added to the bot, this plugin will be skipped.
+* **softDependencies:** List of optional plugin dependencies. These add extra features if the dependency is enabled. If the dependency is not found, nothing will happen.
+* **nodeDependencies:** List of Node.js dependencies that will be installed before loading this plugin. Node dependencies are packages installed using ``npm install <package_name>``. Please make sure not to import this dependency at the top level within the main.js file otherwise your plugin will fail to load.
+* **channels:** Please keep this list empty. Custom plugins currently do not support the channel configuration.
 
+ㅤ
+#### Config Constructor
+If your plugin does not offer a config you can delete the following code snippet from your plugin template.
+```js
+const helloConfig = new this.heart.core.discord.core.config.interface(
+1	this.heart,
+2	{ name: 'hello', plugin: this.getName() },
+3	{
+4		config: {
+5			bot_name: undefined,
+6			bot_id: undefined,
+7			bot: undefined,
+8			permissions: {
+9				test_command: undefined,
+10				info_command: undefined,
+11				ticket_inactivity_event: undefined,
+12			},
+13		}
+14	},
+15 );
+const loadHelloConfig = await this.heart.core.discord.core.config.manager.load(helloConfig);
+if (!loadHelloConfig) {
+	this.setDisabled();
+	this.heart.core.console.log(this.heart.core.console.type.error, `Disabling plugin ${this.getName()}...`);
+	return;
+}
+```
+* **Line 1:** Always keep the `heart` object for the config manager. (Leave this as it is)
+* **Line 2:** ``name`` is the config name. In this example, your config is called ``test``. The default config must be placed in the `/plugins/<plugin_name>/data/configs/` directory. The file name must follow this format: ``en-<config_name>.json5``. Example: ``en-test.json5``. You can find the default config file in your plugin template.
+* **Line 3-15:** This is the important part. It defines the structure of your plugin configuration file. Let's take a look at the default config in the plugin template.
+```js
+{
+    // You can comment here,
+    config: {
+        // here
+        bot_name: "Athena",
+        // or here
+        bot_id: "22354373457231251362",
+        // and even here
+        // 
+        //
+        //
+        // or here :)
+        bot: true,
+        
 
+        // Permission configuration. The following configuration works exactly like the
+        // permission configuration in your permission config file. All permission levels
+        // that are available over there can be used here.
+        permissions: {
+            test_command: 'everyone',
+            info_command: 'member',
+            ticket_inactivity_event: 'everyone',
+        },
+    }
+}
+```
 ---
 
 ✅ You’re now ready to build your own plugin!
