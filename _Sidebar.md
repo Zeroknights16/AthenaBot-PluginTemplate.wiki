@@ -1,4 +1,4 @@
-**AthenaBot Developer Docs**
+**AthenaBot Developer Documentation**
 * [Home](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Home)
 * [Getting Started](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Getting-Started)
 * [Commands](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Creating-Commands)
