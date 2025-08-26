@@ -2,7 +2,7 @@
 
 This page explains how to create your own plugin for **AthenaBot** using the [Plugin Template](https://github.com/Zeroknights16/AthenaBot-PluginTemplate). The internal Developer API makes it easy to extend AthenaBot’s functionality without touching the core code.  
 
-**WARNING:** Familiarity with JavaScript and discord.js is required to follow this documentation!
+**WARNING:** Familiarity with `Node.js` and `discord.js` is **required to follow this documentation**!
 
 ---
 
