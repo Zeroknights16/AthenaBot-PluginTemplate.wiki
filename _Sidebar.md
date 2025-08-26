@@ -1,4 +1,5 @@
 A quick overview of our documentation.
+* [Welcome](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Welcome-to-the-Wiki)
 * [Getting Started](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Getting-Started)
 * [Commands](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Creating-Commands)
 * [Events](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Creating-Event-Listeners)
