@@ -1,6 +1,8 @@
 # Developer API – Getting Started with Plugins
 
-This page explains how to create your own plugin for **AthenaBot** using the [Plugin Template](https://github.com/Zeroknights16/AthenaBot-PluginTemplate). The internal Developer API makes it easy to extend AthenaBot’s functionality without touching the core code.
+This page explains how to create your own plugin for **AthenaBot** using the [Plugin Template](https://github.com/Zeroknights16/AthenaBot-PluginTemplate). The internal Developer API makes it easy to extend AthenaBot’s functionality without touching the core code.  
+
+**WARNING:** Familiarity with JavaScript and discord.js is required to follow this documentation!
 
 ---
 
