@@ -173,8 +173,6 @@ What this means for your configuration file:
 * If a config option is an array, set it to `undefined` in `main.js`.
 
 ``(!)`` **Important:** Objects inside arrays are **not automatically updated**.
-
-**Example:**
 ```js
 // Default config
 example_1: ["236236236236", "32652362362376"],
