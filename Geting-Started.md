@@ -188,7 +188,7 @@ example_2: undefined,
 
 ㅤ
 
-## 2. Well done!
+## 3. Well done!
 You now understand how Athena’s basic plugin initialization works. Take a well deserved break!
 On the following pages, you’ll learn how to work with commands, events, schedules, handlers, and our custom API.
 
