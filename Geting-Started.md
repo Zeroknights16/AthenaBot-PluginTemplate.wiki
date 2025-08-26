@@ -170,9 +170,9 @@ What this means for your configuration file:
 * Copy the entire config into your `main.js` file at lines 3–15.
 * Remove all comments.
 * Set any value that should be configurable to `undefined`.
+* If a config option is an array, set it to `undefined` in `main.js`.
 
 ``(!)`` **Important:** Objects inside arrays are **not automatically updated**.
-* If a config option is an array, set it to `undefined` in `main.js`.
 
 **Example:**
 ```js
