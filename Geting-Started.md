@@ -149,6 +149,45 @@ if (!loadHelloConfig) {
     }
 }
 ```
+ㅤ
+
+This configuration structure is almost identical to the one you defined in your main.js file. The only differences are:
+* Default values replace any previously `undefined` values.
+* The default config includes comments for better readability.
+
+ㅤ
+
+When a new plugin version is loaded, AthenaBot automatically updates configuration files. Here’s how it works:
+* Athena first loads the edited configuration file from the `/configuration` directory.
+* It then compares the structure of this file with the configuration you defined in your `main.js`.
+* If some entries (e.g., `config.permissions.test_command`) are missing but should exist according to the defined structure, Athena adds them to the file.
+* If an update is triggered, comments in the config are refreshed as well.
+
+ㅤ
+
+What this means for your configuration file:
+* Write your default configuration the way you think is best.
+* Copy the entire config into your `main.js` file at lines 3–15.
+* Remove all comments.
+* Set any value that should be configurable to `undefined`.
+
+``(!)`` **Important:** Objects inside arrays are **not automatically updated**.
+* If a config option is an array, set it to `undefined` in `main.js`.
+
+**Example:**
+```js
+// Default config
+example_1: ["236236236236", "32652362362376"],
+example_2: [{
+    "name": "Test",
+    "id": "2653672472347"
+}],
+
+// In main.js
+example_1: undefined,
+example_2: undefined,
+```
+
 ---
 
 ✅ You’re now ready to build your own plugin!
