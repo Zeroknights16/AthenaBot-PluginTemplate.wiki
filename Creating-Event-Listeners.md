@@ -60,7 +60,7 @@ module.exports = class testButton extends event {
 
 	async execute(interaction, interactionId, langConfig) {
 		try {
-			this.heart.core.console.log(this.heart.core.console.type.log, `You just pressed a button!`);
+			interaction.reply({ content: 'You just pressed a button.' });
 		}
 		catch (err) {
 			this.heart.core.console.log(this.heart.core.console.type.error, `An issue occured while executing event ${this.getName()}`);
