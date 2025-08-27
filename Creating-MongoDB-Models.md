@@ -35,8 +35,8 @@ const model = this.heart.core.database.getModel('<model_name>').getModel();
 This returns a **Mongoose model instance**. With this instance, you can search, delete, insert, or modify datasets. For more details on working with models, check out the official [Mongoose documentation](https://mongoosejs.com/docs/models.html) or look for tutorials on YouTube.
 
 ```js
-const model = this.heart.core.database.getModel('test').getModel();
-const docs = await model.find(); // Fetch all docs
+const testModel = this.heart.core.database.getModel('test').getModel();
+const docs = await testModel.find(); // Fetch all docs
 for (let i = 0; i < docs.length; i++) {
 	const testDoc = docs[i];
 	if (i % 2 == 0) continue;
