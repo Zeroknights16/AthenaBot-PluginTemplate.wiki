@@ -45,3 +45,24 @@ load() {
 
 
 ## 2. Working with Handlers
+Handlers are not mandatory, but they are very useful if multiple files require the same functions or access to the same temporary database. They can be easily imported throughout the entire bot and you can access and use handlers provided by different plugins. To do so add following code snippet to your file:
+```js
+const handler = this.heart.core.discord.core.handler.manager.get('<handler_name>');
+```
+In our case:
+```js
+const testHandler = this.heart.core.discord.core.handler.manager.get('test');
+testHandler.setAPI('https://google.com/');
+
+const testAPI = testHandler.getAPI();
+console.log(testAPI); // Returns https://google.com/
+```
+
+Athena provides over `20` custom handlers, ranging from cooldown, permission, and invite handlers to moderation, ticket, and Minecraft access.  
+This allows you, as a developer, to easily integrate Athena's features into your plugin. For example, you can hook into the moderation plugin to automatically warn a user on Discord for certain actions. Athena will then handle the warning process itself.
+```js
+const mod = this.heart.core.discord.core.handler.manager.get('mod');
+await mod.warn(interaction.guild, user, interaction.user, null, reason);
+```
+
+To ensure consistency and maintain the continuity of the bot’s infrastructure, it is recommended to make use of the handlers that Athena offers.
