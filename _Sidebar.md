@@ -7,3 +7,10 @@
 * [MongoDB Models](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Creating-MongoDB-Models)
 * [Schedules](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Creating-Schedules)
 * [Internal API](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Internal-API)
+     * Plugins
+     * Configs
+     * Discord utils
+     * General utils
+     * Emojis
+     * Cache
+     * Rest API
