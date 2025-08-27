@@ -40,12 +40,37 @@ It’s important to note that each event comes with its own parameters, which yo
 ### Interaction Events
 To begin, let’s look at a code snippet from a command file that creates a button.
 ```js
-const button = new ButtonBuilder()
-	.setCustomId(`iynx:athenabot:ac:check:${interaction.user.id}`)
-	.setLabel('Check')
-	.setEmoji(this.heart.core.discord.core.emoji.manager.getEmoji(106))
-	.setStyle(ButtonStyle.Primary);
+const button = new ActionRowBuilder().addComponents(
+	new ButtonBuilder()
+		.setCustomId(`iynx:athenabot:testButton:${interaction.user.id}:${Date.now()}`)
+		.setLabel('Send')
+		.setEmoji(this.heart.core.discord.core.emoji.manager.getEmoji(22))
+		.setStyle(ButtonStyle.Primary));
+interaction.reply({ content: 'Hello World!', components: [button] });
 ```
+The corresponding event file.
+```js
+const event = require('../../../../main/discord/core/events/event.js');
+const { Events, MessageFlags } = require('discord.js');
+
+module.exports = class testButton extends event {
+	constructor(heart) {
+		super(heart, { name: 'testButton', event: { discord: Events.InteractionCreate, bypassManager: false, dm: false, bypassRestrictions: true, permissionLevel: null } });
+	}
+
+	async execute(interaction, interactionId, langConfig) {
+		try {
+			this.heart.core.console.log(this.heart.core.console.type.log, `You just pressed a button!`);
+		}
+		catch (err) {
+			this.heart.core.console.log(this.heart.core.console.type.error, `An issue occured while executing event ${this.getName()}`);
+			new this.heart.core.error.interface(this.heart, err);
+			interaction.reply({ embeds: [this.heart.core.util.discord.generateErrorEmbed(langConfig.lang.unexpected_function_error.replace(/%function%/g, `${this.getName()}`))], flags: MessageFlags.Ephemeral });
+		}
+	}
+};
+```
+
 ㅤ
 
 ## 3. Additional Information
@@ -62,7 +87,7 @@ catch (err) {
     new this.heart.core.error.interface(this.heart, err);
 
     // Optional interaction response (not always necessary)
-    interaction.reply({ embeds: [this.heart.core.util.discord.generateErrorEmbed(langConfig.lang.unexpected_command_error.replace(/%command%/g, `/${interaction.commandName}`))], flags: MessageFlags.Ephemeral });
+    interaction.reply({ embeds: [this.heart.core.util.discord.generateErrorEmbed(langConfig.lang.unexpected_function_error.replace(/%command%/g, `/${interaction.commandName}`))], flags: MessageFlags.Ephemeral });
 }
 ```
 
