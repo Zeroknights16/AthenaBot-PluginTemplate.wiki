@@ -72,6 +72,14 @@ module.exports = class testButton extends event {
 ```
 Component interaction IDs (also referred to as *labels* in `discord.js`) are the unique identifiers for component interactions. They allow Athena to determine, during background checks, which event file should be executed and which configuration options should be applied. It’s important that labels follow this format: `iynx:athenabot:<interaction_name>:<additional_data>`. `<interaction_name>` must match the **event name you defined**, **not** the `discord.js` event name.  
 
+As you may have noticed, the `Discord.interactionCreate` event includes an additional parameter that `discord.js` does not provide: **`interactionId`**. This parameter represents the interaction label, returned as an array. For example: `['iynx', 'athenabot', 'testButton', '<executor_id>', '<data>']`. This is a convenient way to store minor temporary data within Discord. In our example, the button always stores the ID of the user who created the interaction.  
+
+Want to restrict button access so only the user who ran the command can use it? Just add a simple check to your event file:  
+```js
+if (interaction.user.id !== interactionId[3]) return interaction.reply({ content: 'No Access' });
+```
+Athena makes extensive use of this feature. For instance, if you’re building a leaderboard, you can store the current page number inside interactionId, and so on.
+
 ㅤ
 
 ## 3. Additional Information
