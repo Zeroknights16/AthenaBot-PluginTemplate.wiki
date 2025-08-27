@@ -52,3 +52,12 @@ module.exports = class test extends command {
 
 2. Create a new command file within your `/plugins/<plugin_name>/src/commands/` directory.
 3. The name of the file must follow this format: `<command_name>.js`
+
+### Parameters
+* **name:** The name of the command
+* **data:** A [Discord slash command builder](https://discordjs.guide/slash-commands/parsing-options.html#parsing-options) object
+* **contextMenu:** Set to `true` if this command is a context menu command; otherwise, `false`.
+* **global:** Should be kept as `true`.
+* **category:** Help category for the command. Keep this as `general`.
+* **bypass:** Must be kept as `true`.
+* **permissionLevel:** The required permission level to execute the command. Works the same way as the permission configuration. Set to `null` to allow everyone to execute this command. If an invalid permission level is provided, Athena will automatically restrict access. It’s recommended to make this configurable in your plugin’s configuration file, similar to Athena’s permission system.
