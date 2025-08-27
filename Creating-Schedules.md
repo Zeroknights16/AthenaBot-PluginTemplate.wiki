@@ -80,3 +80,22 @@ module.exports = class tempUnmute extends scheduledTask {
 	}
 };
 ```
+
+ㅤ
+
+## 3. Additional Information
+
+``(!)`` It’s important to note that intervals are **not executed immediately**. Once the time until the next execution has passed, the schedule is pushed to Athena’s schedule queue. Because of this, it may take up to **20 additional seconds** for your schedule to run.
+
+`(!)` Athena provides a **custom error logging system** that is deeply integrated into the framework. It features automatic error reporting, file logging, and detailed error messages. To keep this system working correctly, **do not throw errors directly** (e.g., `throw new Error`). Instead, always catch errors and handle them using Athena’s error interface.
+
+**Example:**
+```js
+try {
+    // Your code here
+}
+catch (err) {
+    this.heart.core.console.log(this.heart.core.console.type.error, `An issue occurred while executing schedule event ${this.getName()}`);
+    new this.heart.core.error.interface(this.heart, err);
+}
+```
