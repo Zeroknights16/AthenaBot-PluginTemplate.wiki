@@ -39,7 +39,13 @@ It’s important to note that each event comes with its own parameters, which yo
 
 ### Interaction Events
 To begin, let’s look at a code snippet from a command file that creates a button.
-
+```js
+const button = new ButtonBuilder()
+	.setCustomId(`iynx:athenabot:ac:check:${interaction.user.id}`)
+	.setLabel('Check')
+	.setEmoji(this.heart.core.discord.core.emoji.manager.getEmoji(106))
+	.setStyle(ButtonStyle.Primary);
+```
 ㅤ
 
 ## 3. Additional Information
