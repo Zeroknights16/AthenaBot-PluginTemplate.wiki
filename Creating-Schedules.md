@@ -30,3 +30,53 @@ module.exports = class loop extends scheduledTask {
 
 
 ## 2. Schedule Response
+Schedules are used to handle tasks that occur repeatedly. A common example is **unmutes**:  
+When a user is muted, the mute duration and punishment date are stored in the user database. The bot will then load all documents of currently muted users and, at each `<interval>` check, determine whether the mute has expired. If so, it will automatically execute the `unmute` function.  
+
+For an example let's check out the unmute schedule from Athena's source code:
+```js
+module.exports = class tempUnmute extends scheduledTask {
+	constructor(heart) {
+		super(heart, 'tempUnmute', { repeat: true, interval: 223000 });
+	}
+
+	async execute() {
+		try {
+			const commonConfig = this.heart.core.config.common.get(); // common.json config
+			const guild = this.heart.core.discord.guilds.cache.get(commonConfig.bot.discord_guild_id); // Guild the bot is running in
+			if (!guild) return;
+
+			const mod = this.heart.core.discord.core.handler.manager.get('mod'); // Moderation handler
+			const model = this.heart.core.database.getModel('user').getModel(); // User MongoDB model
+			const data = await model.find({
+				guildId: guild.id,
+				muted: true,
+			});
+
+			for (let i = 0, length = data.length; i < length; i++) {
+				const punishment = await mod.load(data[i].mutes[data[i].mutes.length - 1]); // Loads punishment
+				const validTil = punishment.validTil();
+
+				if (punishment.isActive() && !validTil.permanent && !validTil.active) { // Checks if punishment is still active
+					const user = await this.heart.core.discord.users.fetch(data[i].userId, { force: true, cache: true });
+					if (!user) {
+						await data[i].deleteOne();
+						continue;
+					}
+
+					const unmute = await mod.unmute(guild, user, this.heart.core.discord.user, false, punishment); // Unmutes the user
+					if (!unmute) {
+						this.heart.core.console.log(this.heart.core.console.type.log, `User with the ID ${punishment.getUserId()} has been unmuted due to`);
+						this.heart.core.console.log(this.heart.core.console.type.log, `his temporary mute running out. Punishment ID: ${punishment.getPunishmentId()}`);
+					}
+					await this.heart.core.util.util.sleep(2000); // Wait 2 seconds until the next user is checked to avoid rate limits
+				}
+			}
+		}
+		catch (err) {
+			this.heart.core.console.log(this.heart.core.console.type.error, `An issue occurred while executing schedule event ${this.getName()}`);
+			new this.heart.core.error.interface(this.heart, err);
+		}
+	}
+};
+```
