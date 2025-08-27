@@ -29,3 +29,35 @@ module.exports = class startUp extends event {
 * **dm:** Applicable only for `Discord.interactionCreate` events. Determines whether the interaction should also fire in DMs. If set to `true`, the command will bypass permission restrictions and runs on a different cooldown handler. 
 * **bypassRestrictions:** Must be kept as `true`.
 * **permissionLevel:** Applicable only for `Discord.interactionCreate` events. The required permission level to execute the button/modal/component interaction. Works the same way as the permission configuration. Set to `null` to allow everyone to execute this component interaction. If an invalid permission level is provided, Athena will automatically restrict access. It’s recommended to make this configurable in your plugin’s configuration file, similar to Athena’s permission system.
+
+ㅤ
+
+
+## 2. Event Response
+It’s important to note that each event comes with its own parameters, which you’ll receive in the method header. A full list of available events and their return values can be found [here](https://gist.github.com/Iliannnn/f4985563833e2538b1b96a8cb89d72bb). Event handling works the same way as in **Discord.js**, with one exception: **interaction events**. We’ll take a closer look at those next.
+
+
+### Interaction Events
+To begin, let’s look at a code snippet from a command file that creates a button.
+
+ㅤ
+
+## 3. Additional Information
+
+`(!)` Athena provides a **custom error logging system** that is deeply integrated into the framework. It features automatic error reporting, file logging, and detailed error messages. To keep this system working correctly, **do not throw errors directly** (e.g., `throw new Error`). Instead, always catch errors and handle them using Athena’s error interface.
+
+**Example:**
+```js
+try {
+    // Your code here
+}
+catch (err) {
+    this.heart.core.console.log(this.heart.core.console.type.error, `An issue occurred while executing command ${this.getName()}`);
+    new this.heart.core.error.interface(this.heart, err);
+
+    // Optional interaction response (not always necessary)
+    interaction.reply({ embeds: [this.heart.core.util.discord.generateErrorEmbed(langConfig.lang.unexpected_command_error.replace(/%command%/g, `/${interaction.commandName}`))], flags: MessageFlags.Ephemeral });
+}
+```
+
+`(!)` Athena provides custom embed builders for sending **warnings**, **errors**, and **success messages**. It is recommended to use these builders to maintain consistency across your plugin. Check the [documentation](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Internal-API) to learn how to use them effectively.
