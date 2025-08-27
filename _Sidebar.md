@@ -9,8 +9,10 @@
 * [Internal API](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Internal-API)
      * Plugins
      * Configs
+     * Embeds
      * Discord utils
      * General utils
      * Emojis
      * Cache
+     * User Data
      * Rest API
