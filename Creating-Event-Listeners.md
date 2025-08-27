@@ -70,6 +70,8 @@ module.exports = class testButton extends event {
 	}
 };
 ```
+Component interaction IDs (also referred to as *labels* in `discord.js`) are the unique identifiers for component interactions. They allow Athena to determine, during background checks, which event file should be executed and which configuration options should be applied. It’s important that labels follow this format:  
+ `iynx:athenabot:<interaction_name>:<additional_data>`. `<interaction_name>` must match the **event name you defined**, **not** the `discord.js` event name.  
 
 ㅤ
 
