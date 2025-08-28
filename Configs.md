@@ -9,5 +9,5 @@ const config = this.heart.core.discord.core.config.manager.get('<config_name>').
 
 This will return:
 
-* `null` - if the config could not be found.
-* `config_json` - if the config was found.
+* `null` → if the config could not be found.
+* `config_json` → if the config was found.
