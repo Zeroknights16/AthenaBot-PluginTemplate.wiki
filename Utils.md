@@ -73,23 +73,38 @@ const id = this.heart.core.util.util.generateRandom(7, 10, ['0', '1', '2', '3', 
 ㅤ
 * ``.isNumber(string)`` -  Check if a string is a number.  
 -> **returns:** `True` if the string is a number, `false` otherwise.
+```js
+// Returns true
+const isNumber = this.heart.core.util.util.isNumber('2165236727247347835835845845');
+```
 
 ㅤ
 * ``.isEquation(string)`` -  Check if a string is an equation.  
 -> **returns:** `True` if the string is an equation, `false` otherwise.
-
-ㅤ
-* ``.getRegex(string)`` -  Get a regular expression object.  
--> **returns:** The regular expression object.
+```js
+// Returns false
+const isEquation = this.heart.core.util.util.isNumber('2 * 326 * 23623 + d + 326 - 23');
+```
 
 ㅤ
 * ``.validateHex(string)`` -  Validate a hex color code.  
 -> **returns:** `True` if the hex color code is valid, `false` otherwise.
+```js
+// Returns true
+const isHex = this.heart.core.util.util.validateHex('#783224');
+```
 
 ㅤ
 * ``.isPicture(string)`` -  Check if a file is a picture based on its extension.  
 -> **returns:** `True` if the file is a picture, `false` otherwise.
+```js
+const isPicture = this.heart.core.util.util.isPicture(attachment.name);
+```
 
 ㅤ
 * ``.validateURL(string)`` -  Validate a URL.  
 -> **returns:** `True` if the URL is valid, `false` otherwise.
+```js
+// Returns true
+const isURL = this.heart.core.util.util.validateURL('https://discord.gg/');
+```
