@@ -6,7 +6,86 @@ This page explains how to create your own plugin for **AthenaBot** using the [Pl
 
 ---
 
-## 1. Downloading the Plugin Template
+## 1. Setting up your Editor
+If you are using Visual Studio Code you can import some of the typings by adding the following file to the root directory of AthenaBot. This will display several functions that are available in your files. Create a file called ``jsconfig.json`` with the following content:
+
+```json
+{
+    "compilerOptions": {
+        "module": "ESNext",
+        "moduleResolution": "Node",
+        "target": "ES2020",
+        "jsx": "react",
+        "strictNullChecks": true,
+        "strictFunctionTypes": true,
+        "baseUrl": "./",
+        "paths": {
+            "*": ["types/*"],
+        }
+    },
+    "exclude": [
+        "node_modules",
+        "**/node_modules/*"
+    ]
+}
+```
+
+ㅤ
+
+We are using [Eslint](https://www.npmjs.com/package/eslint) to keep our code as clean as possible. Here's our config file if you want to use the same one. Create a file called ``.eslintrc.json``:
+```json
+{
+	"extends": ["eslint:recommended"],
+	"env": {
+		"node": true,
+		"es6": true
+	},
+	"parserOptions": {
+		"ecmaVersion": 2020
+	},
+	"rules": {
+		"brace-style": ["error", "stroustrup", { "allowSingleLine": true }],
+		"comma-dangle": ["error", "always-multiline"],
+		"comma-spacing": "error",
+		"comma-style": "error",
+		"curly": ["error", "multi-line", "consistent"],
+		"dot-location": ["error", "property"],
+		"handle-callback-err": "off",
+		"indent": ["error", "tab"],
+		"max-nested-callbacks": ["error", { "max": 4 }],
+		"max-statements-per-line": ["error", { "max": 2 }],
+		"no-console": "off",
+		"no-empty-function": "error",
+		"no-floating-decimal": "error",
+		"no-inline-comments": "off",
+		"no-lonely-if": "error",
+		"no-multi-spaces": "error",
+		"no-multiple-empty-lines": ["error", { "max": 2, "maxEOF": 1, "maxBOF": 0 }],
+		"no-shadow": ["error", { "allow": ["err", "resolve", "reject"] }],
+		"no-trailing-spaces": ["error"],
+		"no-var": "off",
+		"object-curly-spacing": ["error", "always"],
+		"prefer-const": "error",
+		"quotes": ["error", "single"],
+		"semi": ["error", "always"],
+		"space-before-blocks": "error",
+		"space-before-function-paren": ["error", {
+			"anonymous": "never",
+			"named": "never",
+			"asyncArrow": "always"
+		}],
+		"space-in-parens": "error",
+		"space-infix-ops": "error",
+		"space-unary-ops": "error",
+		"spaced-comment": "error",
+		"yoda": "error"
+	}
+}
+```
+
+ㅤ
+
+## 2. Downloading the Plugin Template
 1. Go to the [Plugin Template repository](https://github.com/Zeroknights16/AthenaBot-PluginTemplate).
 2. Download the template files (`Code → Download ZIP` or via `git clone`).
 3. Place the entire folder into your AthenaBot installation under:
@@ -32,7 +111,7 @@ AthenaBot/
 ```
 
 ㅤ
-## 2. Understanding the Plugin Template
+## 3. Understanding the Plugin Template
 ### Main File
 Below you can see the entry point of your plugin. This example was taken from the template itself. We'll be going step by step through the whole `main.js` file.
 
@@ -194,7 +273,7 @@ AthenaBot provides a powerful framework that takes much of the heavy lifting off
 
 ㅤ
 
-## 3. Well done!
+## 4. Well done!
 You now understand how Athena’s basic plugin initialization works. Take a well deserved break! On the following pages, you’ll learn how to work with commands, events, schedules, handlers, and our custom API.
 
 ---
