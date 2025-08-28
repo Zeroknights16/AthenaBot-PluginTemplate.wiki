@@ -60,3 +60,11 @@ const placeholders = {
 const embed = this.heart.core.util.discord.resolveEmbed(embedConfiguration, placeholders, interaction.guild, interaction.member);
 interaction.reply({ embeds: [embed] });
 ```
+
+First of all, the **embed configuration** is the most important part. It follows the official **Embed JSON representation** that you’re already familiar with.  This works just like the configuration in our `language` file. If you need help understanding the embed structure, you can use an online embed builder [here](https://embed.dan.onl/).  
+
+Additionally, Athena provides **four custom fields** to extend the embed functionality:
+* ``defaultFooter:`` If set to true, the time when the embed is generated will be set as timestamp
+* ``defaultFooter:`` If set to true, the default footer text from your common.json config will be used, e.g. ``Iynx Discord Bot``
+* ``guildIcon:`` If set to true & the guild instance is provided to the ``.resolveEmbed()`` function, the guild icon will be displayed in the embed's thumbnail.
+* ``userIcon:`` If set to true & the user instance is provided to the ``.resolveEmbed()`` function, the user's avatar will be displayed in the embed's thumbnail.
