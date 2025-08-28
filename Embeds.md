@@ -61,7 +61,7 @@ const embed = this.heart.core.util.discord.resolveEmbed(embedConfiguration, plac
 interaction.reply({ embeds: [embed] });
 ```
 
-First of all, the **embed configuration** is the most important part. It follows the official **Embed JSON representation** that you’re already familiar with.  This works just like the configuration in our `language` file. If you need help understanding the embed structure, you can use an online embed builder [here](https://embed.dan.onl/).  
+The **embed configuration** is the most important part. It follows the official **Embed JSON representation** that you’re already familiar with.  This works just like the configuration in our `language` file. If you need help understanding the embed structure, you can use an online embed builder [here](https://embed.dan.onl/).  
 
 Additionally, Athena provides **four custom fields** to extend the embed functionality:
 * ``defaultFooter:`` If set to true, the time when the embed is generated will be set as timestamp
