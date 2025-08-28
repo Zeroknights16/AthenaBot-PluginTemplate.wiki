@@ -20,6 +20,9 @@ Let’s take a quick look at a plugin’s instance functions. In most cases, you
 ```js
 const plugin = this.heart.core.discord.core.plugin.manager.get('<plugin_name>');
 ```   
+`(!)` If the plugin is not found, this function will return ``null``.  
+
+ㅤ
 
 `(!)` All following code snippets and explanations work similarly for plugins, commands, events, and schedules. We won’t go through each one in detail, but here are the relevant imports:
 ```js
