@@ -10,27 +10,58 @@ const utils = this.heart.core.util.util;
 
 * ``.secureEval(string)`` -  Securely evaluate a string by removing non-numeric characters.  
 -> **returns:** The evaluated string
+```js
+const equation = parseInt(eval(this.heart.core.util.util.secureEval('1 * 2 + 5')));
+```
 
 * ``.ms(string)`` -  Convert a time string to milliseconds. Format: 12h 2m 15s 262ms   
 -> **returns:** The time in milliseconds.
+```js
+// Returns 126000
+const time = this.heart.core.util.util.ms('2m 6s'); 
+```
 
 * ``.ms(number)`` -  Convert a milliseconds to a time string.   
 -> **returns:** The time as time string (12h 2m 15s 262ms).
+```js
+// Returns 1m
+const time = this.heart.core.util.util.ms(60000); 
+```
 
 * ``.resolveTime(string)`` -   Resolve a time string to milliseconds. Format: All you can think of including the one above  
 -> **returns:** The time in milliseconds.
+```js
+const time = this.heart.core.util.util.resolveTime('1,5h'); 
+```
 
 * ``await .sleep(number)`` -  Sleep for a specified amount of time in milliseconds.  
 -> **returns:** A promise that resolves after the sleep time.
+```js
+// Stops here for 4 seconds before continuing with your code
+await this.heart.core.util.util.sleep(4000);
+```
 
 * ``.getRandomElement(array)`` -  Get a random element from an array.  
 -> **returns:** The random element.
+```js
+const random = this.heart.core.util.util.getRandomElement([1, 2, 3, 4]);
+```
 
 * ``.upperCase(string)`` -  Convert the first letter of a string to uppercase.  
 -> **returns:** The modified string.
+```js
+// Returns 'Hello'
+const random = this.heart.core.util.util.upperCase('hello');
+```
 
 * ``.generateRandom(number, number, array)`` -  Generate a random string.  
 -> **returns:** The random string.
+```js
+// First number: Minimun length
+// Second number: Maximum length
+// Array: Available characters to generate the random string with
+const id = this.heart.core.util.util.generateRandom(7, 10, ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9']);
+```
 
 * ``.isNumber(string)`` -  Check if a string is a number.  
 -> **returns:** `True` if the string is a number, `false` otherwise.
