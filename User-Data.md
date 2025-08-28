@@ -11,116 +11,116 @@ const userData = this.heart.core.database.userData.getUserDataBuilder('<user_id>
 ```
 That’s it! Now you’re ready to use all of the following functions:
 
-* **getMemberJoined():** Returns the date the user joined the guild.  
-* **getVerifiedAt():** Returns the timestamp of when the user got verified.  
-* **isBlacklisted():** Checks if the user is blacklisted.  
-* **getBlacklists():** Returns all blacklist entries of the user.  
-* **getActiveWarnings():** Returns currently active warnings of the user.  
-* **getWarnings():** Returns all warnings (active + expired) of the user.  
-* **getKicks():** Returns the number of times the user has been kicked.  
-* **isBanned():** Checks if the user is currently banned.  
-* **getBans():** Returns the ban history of the user.  
-* **isMuted():** Checks if the user is currently muted.  
-* **getMutes():** Returns the mute history of the user.  
-* **getSuggestionsSubmitted():** Returns the number of suggestions the user submitted.  
-* **getSuggestionsDealtWith():** Returns how many of the user’s suggestions were handled.  
-* **isStaff():** Checks if the user is staff.  
-* **getStaffRoleId():** Returns the staff role ID assigned to the user.  
-* **getCalltime():** Returns the total call time of the user.  
-* **getStaffStatsTicketsClosed():** Returns the number of tickets the staff user has closed.  
-* **getStaffStatsTicketsMessageSent():** Returns the number of messages sent in tickets by the staff user.  
-* **getStaffStatsTicketsClaimed():** Returns the number of tickets claimed by the staff user.  
-* **getStaffStatsTicketsUnclaimed():** Returns the number of tickets unclaimed by the staff user.  
-* **getStaffStatsApplicationsManaged():** Returns the number of applications managed by the staff user.  
-* **getStaffStatsSuggestionsManaged():** Returns the number of suggestions managed by the staff user.  
-* **getStaffStatsModerationKick():** Returns the number of kicks performed by the staff user.  
-* **getStaffStatsModerationBan():** Returns the number of bans performed by the staff user.  
-* **getStaffStatsModerationBlacklist():** Returns the number of blacklists performed by the staff user.  
-* **getStaffStatsModerationMute():** Returns the number of mutes performed by the staff user.  
-* **getStaffStatsModerationWarn():** Returns the number of warnings issued by the staff user.  
-* **getStaffStatsModerationUnban():** Returns the number of unbans performed by the staff user.  
-* **getStaffStatsModerationUnblacklist():** Returns the number of unblacklists performed by the staff user.  
-* **getStaffStatsModerationUnwarn():** Returns the number of warnings removed by the staff user.  
-* **getStaffStatsModerationUnmuted():** Returns the number of unmutes performed by the staff user.  
-* **getTicketsClosed():** Returns the number of tickets closed by the user.  
-* **getTicketsOpened():** Returns the number of tickets opened by the user.  
-* **getTicketsMessageSent():** Returns the number of messages the user sent in tickets.  
-* **getApplicationCooldown():** Returns the application cooldown for the user.  
-* **getApplicationOpened():** Returns the number of applications the user opened.  
-* **getApplicationManaged():** Returns the number of applications managed by the user.  
-* **getTclaim():** Returns the number of tickets claimed by the user.  
-* **getTunclaim():** Returns the number of tickets unclaimed by the user.  
-* **getMessages():** Returns the total number of messages sent by the user.  
-* **getMessageCooldown():** Returns the message cooldown for the user.  
-* **getXp():** Returns the XP (experience points) of the user.  
-* **getLevel():** Returns the current level of the user.  
-* **getAcUsed():** Returns the number of adventure commands used by the user.  
-* **getAcTarget():** Returns how many adventure command targets the user had.  
-* **getAcSuccess():** Returns the number of successful adventure commands by the user.  
-* **getGtwPlayed():** Returns the number of “Guess the Word” games played by the user.  
-* **getGtwWon():** Returns the number of “Guess the Word” games won by the user.  
-* **getGtwWinStreak():** Returns the highest win streak in “Guess the Word”.  
-* **getGtwWinStreakCurrent():** Returns the current win streak in “Guess the Word”.  
-* **getGtnPlayed():** Returns the number of “Guess the Number” games played.  
-* **getGtnWon():** Returns the number of “Guess the Number” games won.  
-* **getGtnWinStreak():** Returns the highest win streak in “Guess the Number”.  
-* **getGtnWinStreakCurrent():** Returns the current win streak in “Guess the Number”.  
-* **getRpsPlayed():** Returns the number of Rock-Paper-Scissors games played.  
-* **getRpsWon():** Returns the number of Rock-Paper-Scissors games won.  
-* **getRpsWinStreak():** Returns the highest win streak in Rock-Paper-Scissors.  
-* **getRpsWinStreakCurrent():** Returns the current win streak in Rock-Paper-Scissors.  
-* **getHigerorlowerHighscore():** Returns the highest score in Higher or Lower.  
-* **getHigerorlowerPlayed():** Returns the number of Higher or Lower games played.  
-* **getTriviaPlayed():** Returns the number of Trivia games played.  
-* **getTriviaWon():** Returns the number of Trivia games won.  
-* **getTriviaWinStreak():** Returns the highest win streak in Trivia.  
-* **getTriviaWinStreakCurrent():** Returns the current win streak in Trivia.  
-* **getBirthdayDay():** Returns the user’s birthday day.  
-* **getBirthdayMonth():** Returns the user’s birthday month.  
-* **getBirthdayPrivacy():** Returns the privacy setting of the user’s birthday.  
-* **getBirthdaySet():** Checks if the user has set a birthday.  
-* **getBirthdayRemove():** Removes the user’s birthday.  
-* **getInvites():** Returns the total number of invites the user has made.  
-* **getFakeInvites():** Returns the number of fake invites by the user.  
-* **getFakeJoin():** Returns the number of fake joins registered by the user.  
-* **getInvitedBy():** Returns the inviter of the user.  
-* **getLeft():** Returns how many times the user left the guild.  
-* **getEconomyRank():** Returns the user’s economy rank.  
-* **getEconomyKarma():** Returns the current karma of the user.  
-* **getEconomyKarmaTotal():** Returns the total karma accumulated by the user.  
-* **getEconomyCoins():** Returns the current coin balance of the user.  
-* **getEconomyCoinsTotal():** Returns the total coins accumulated by the user.  
-* **getEconomyBank():** Returns the bank balance of the user.  
-* **getEconomyBankLevel():** Returns the user’s bank level.  
-* **getEconomyDaily():** Returns the daily economy streak progress.  
-* **getEconomyDailyClaimed():** Checks if the user claimed their daily reward.  
-* **getEconomyDailyStreak():** Returns the user’s current daily streak.  
-* **getEconomyDailyHighestStreak():** Returns the user’s highest daily streak.  
-* **getEconomyWeekly():** Returns the weekly economy streak progress.  
-* **getEconomyWeeklyClaimed():** Checks if the user claimed their weekly reward.  
-* **getEconomyWeeklyStreak():** Returns the user’s current weekly streak.  
-* **getEconomyWeeklyHighestStreak():** Returns the user’s highest weekly streak.  
-* **getEconomyJobFisherLevel():** Returns the user’s Fisher job level.  
-* **getEconomyJobFisherRequirementTotal():** Returns the total Fisher job requirements completed.  
-* **getEconomyJobFisherRequirementFailed():** Returns the number of failed Fisher job requirements.  
-* **getEconomyJobFisherRequirementFish():** Returns the number of fish caught by the user.  
-* **getEconomyJobFisherRequirementTrash():** Returns the amount of trash caught by the user.  
-* **getEconomyJobFisherRequirementTreasure():** Returns the treasures caught by the user.  
-* **getEconomyJobFisherRequirementCommon():** Returns the common items caught by the user.  
-* **getEconomyJobFisherRequirementEpic():** Returns the epic items caught by the user.  
-* **getEconomyJobFisherRequirementLegendary():** Returns the legendary items caught by the user.  
-* **getEconomyBoosterList():** Returns the list of active economy boosters.  
-* **getEconomyBoosterUsed():** Returns the boosters already used by the user.  
-* **getEconomyBoosterCollected():** Returns the boosters collected by the user.  
-* **getEconomyLootbox():** Returns the number of lootboxes the user owns.  
-* **getEconomyLootboxOpened():** Returns the number of lootboxes opened by the user.  
-* **getEconomyQuestDailySelected():** Returns the currently selected daily quest.  
-* **getEconomyStatQuestDailyFinished():** Returns the number of daily quests finished.  
-* **getEconomyQuestWeeklySelected():** Returns the currently selected weekly quest.  
-* **getEconomyStatQuestWeeklyFinished():** Returns the number of weekly quests finished.  
-* **getEconomyShopOtiPurchased():** Returns the items purchased from the shop.  
-* **getEconomyBegUsed():** Returns the number of times the beg command was used.  
-* **getEconomyBegSuccess():** Returns the number of successful begs.  
-* **getEconomyRobAttempts():** Returns the number of robbery attempts made.  
-* **getEconomyRobSuccess():** Returns the number of successful robberies.  
-* **getEconomyRobbed():** Returns how many times the user has been robbed.
+* ``getMemberJoined():`` Returns the date the user joined the guild.  
+* ``getVerifiedAt():`` Returns the timestamp of when the user got verified.  
+* ``isBlacklisted():`` Checks if the user is blacklisted.  
+* ``getBlacklists():`` Returns all blacklist entries of the user.  
+* ``getActiveWarnings():`` Returns currently active warnings of the user.  
+* ``getWarnings():`` Returns all warnings (active + expired) of the user.  
+* ``getKicks():`` Returns the number of times the user has been kicked.  
+* ``isBanned():`` Checks if the user is currently banned.  
+* ``getBans():`` Returns the ban history of the user.  
+* ``isMuted():`` Checks if the user is currently muted.  
+* ``getMutes():`` Returns the mute history of the user.  
+* ``getSuggestionsSubmitted():`` Returns the number of suggestions the user submitted.  
+* ``getSuggestionsDealtWith():`` Returns how many of the user’s suggestions were handled.  
+* ``isStaff():`` Checks if the user is staff.  
+* ``getStaffRoleId():`` Returns the staff role ID assigned to the user.  
+* ``getCalltime():`` Returns the total call time of the user.  
+* ``getStaffStatsTicketsClosed():`` Returns the number of tickets the staff user has closed.  
+* ``getStaffStatsTicketsMessageSent():`` Returns the number of messages sent in tickets by the staff user.  
+* ``getStaffStatsTicketsClaimed():`` Returns the number of tickets claimed by the staff user.  
+* ``getStaffStatsTicketsUnclaimed():`` Returns the number of tickets unclaimed by the staff user.  
+* ``getStaffStatsApplicationsManaged():`` Returns the number of applications managed by the staff user.  
+* ``getStaffStatsSuggestionsManaged():`` Returns the number of suggestions managed by the staff user.  
+* ``getStaffStatsModerationKick():`` Returns the number of kicks performed by the staff user.  
+* ``getStaffStatsModerationBan():`` Returns the number of bans performed by the staff user.  
+* ``getStaffStatsModerationBlacklist():`` Returns the number of blacklists performed by the staff user.  
+* ``getStaffStatsModerationMute():`` Returns the number of mutes performed by the staff user.  
+* ``getStaffStatsModerationWarn():`` Returns the number of warnings issued by the staff user.  
+* ``getStaffStatsModerationUnban():`` Returns the number of unbans performed by the staff user.  
+* ``getStaffStatsModerationUnblacklist():`` Returns the number of unblacklists performed by the staff user.  
+* ``getStaffStatsModerationUnwarn():`` Returns the number of warnings removed by the staff user.  
+* ``getStaffStatsModerationUnmuted():`` Returns the number of unmutes performed by the staff user.  
+* ``getTicketsClosed():`` Returns the number of tickets closed by the user.  
+* ``getTicketsOpened():`` Returns the number of tickets opened by the user.  
+* ``getTicketsMessageSent():`` Returns the number of messages the user sent in tickets.  
+* ``getApplicationCooldown():`` Returns the application cooldown for the user.  
+* ``getApplicationOpened():`` Returns the number of applications the user opened.  
+* ``getApplicationManaged():`` Returns the number of applications managed by the user.  
+* ``getTclaim():`` Returns the number of tickets claimed by the user.  
+* ``getTunclaim():`` Returns the number of tickets unclaimed by the user.  
+* ``getMessages():`` Returns the total number of messages sent by the user.  
+* ``getMessageCooldown():`` Returns the message cooldown for the user.  
+* ``getXp():`` Returns the XP (experience points) of the user.  
+* ``getLevel():`` Returns the current level of the user.  
+* ``getAcUsed():`` Returns the number of adventure commands used by the user.  
+* ``getAcTarget():`` Returns how many adventure command targets the user had.  
+* ``getAcSuccess():`` Returns the number of successful adventure commands by the user.  
+* ``getGtwPlayed():`` Returns the number of “Guess the Word” games played by the user.  
+* ``getGtwWon():`` Returns the number of “Guess the Word” games won by the user.  
+* ``getGtwWinStreak():`` Returns the highest win streak in “Guess the Word”.  
+* ``getGtwWinStreakCurrent():`` Returns the current win streak in “Guess the Word”.  
+* ``getGtnPlayed():`` Returns the number of “Guess the Number” games played.  
+* ``getGtnWon():`` Returns the number of “Guess the Number” games won.  
+* ``getGtnWinStreak():`` Returns the highest win streak in “Guess the Number”.  
+* ``getGtnWinStreakCurrent():`` Returns the current win streak in “Guess the Number”.  
+* ``getRpsPlayed():`` Returns the number of Rock-Paper-Scissors games played.  
+* ``getRpsWon():`` Returns the number of Rock-Paper-Scissors games won.  
+* ``getRpsWinStreak():`` Returns the highest win streak in Rock-Paper-Scissors.  
+* ``getRpsWinStreakCurrent():`` Returns the current win streak in Rock-Paper-Scissors.  
+* ``getHigerorlowerHighscore():`` Returns the highest score in Higher or Lower.  
+* ``getHigerorlowerPlayed():`` Returns the number of Higher or Lower games played.  
+* ``getTriviaPlayed():`` Returns the number of Trivia games played.  
+* ``getTriviaWon():`` Returns the number of Trivia games won.  
+* ``getTriviaWinStreak():`` Returns the highest win streak in Trivia.  
+* ``getTriviaWinStreakCurrent():`` Returns the current win streak in Trivia.  
+* ``getBirthdayDay():`` Returns the user’s birthday day.  
+* ``getBirthdayMonth():`` Returns the user’s birthday month.  
+* ``getBirthdayPrivacy():`` Returns the privacy setting of the user’s birthday.  
+* ``getBirthdaySet():`` Checks if the user has set a birthday.  
+* ``getBirthdayRemove():`` Removes the user’s birthday.  
+* ``getInvites():`` Returns the total number of invites the user has made.  
+* ``getFakeInvites():`` Returns the number of fake invites by the user.  
+* ``getFakeJoin():`` Returns the number of fake joins registered by the user.  
+* ``getInvitedBy():`` Returns the inviter of the user.  
+* ``getLeft():`` Returns how many times the user left the guild.  
+* ``getEconomyRank():`` Returns the user’s economy rank.  
+* ``getEconomyKarma():`` Returns the current karma of the user.  
+* ``getEconomyKarmaTotal():`` Returns the total karma accumulated by the user.  
+* ``getEconomyCoins():`` Returns the current coin balance of the user.  
+* ``getEconomyCoinsTotal():`` Returns the total coins accumulated by the user.  
+* ``getEconomyBank():`` Returns the bank balance of the user.  
+* ``getEconomyBankLevel():`` Returns the user’s bank level.  
+* ``getEconomyDaily():`` Returns the daily economy streak progress.  
+* ``getEconomyDailyClaimed():`` Checks if the user claimed their daily reward.  
+* ``getEconomyDailyStreak():`` Returns the user’s current daily streak.  
+* ``getEconomyDailyHighestStreak():`` Returns the user’s highest daily streak.  
+* ``getEconomyWeekly():`` Returns the weekly economy streak progress.  
+* ``getEconomyWeeklyClaimed():`` Checks if the user claimed their weekly reward.  
+* ``getEconomyWeeklyStreak():`` Returns the user’s current weekly streak.  
+* ``getEconomyWeeklyHighestStreak():`` Returns the user’s highest weekly streak.  
+* ``getEconomyJobFisherLevel():`` Returns the user’s Fisher job level.  
+* ``getEconomyJobFisherRequirementTotal():`` Returns the total Fisher job requirements completed.  
+* ``getEconomyJobFisherRequirementFailed():`` Returns the number of failed Fisher job requirements.  
+* ``getEconomyJobFisherRequirementFish():`` Returns the number of fish caught by the user.  
+* ``getEconomyJobFisherRequirementTrash():`` Returns the amount of trash caught by the user.  
+* ``getEconomyJobFisherRequirementTreasure():`` Returns the treasures caught by the user.  
+* ``getEconomyJobFisherRequirementCommon():`` Returns the common items caught by the user.  
+* ``getEconomyJobFisherRequirementEpic():`` Returns the epic items caught by the user.  
+* ``getEconomyJobFisherRequirementLegendary():`` Returns the legendary items caught by the user.  
+* ``getEconomyBoosterList():`` Returns the list of active economy boosters.  
+* ``getEconomyBoosterUsed():`` Returns the boosters already used by the user.  
+* ``getEconomyBoosterCollected():`` Returns the boosters collected by the user.  
+* ``getEconomyLootbox():`` Returns the number of lootboxes the user owns.  
+* ``getEconomyLootboxOpened():`` Returns the number of lootboxes opened by the user.  
+* ``getEconomyQuestDailySelected():`` Returns the currently selected daily quest.  
+* ``getEconomyStatQuestDailyFinished():`` Returns the number of daily quests finished.  
+* ``getEconomyQuestWeeklySelected():`` Returns the currently selected weekly quest.  
+* ``getEconomyStatQuestWeeklyFinished():`` Returns the number of weekly quests finished.  
+* ``getEconomyShopOtiPurchased():`` Returns the items purchased from the shop.  
+* ``getEconomyBegUsed():`` Returns the number of times the beg command was used.  
+* ``getEconomyBegSuccess():`` Returns the number of successful begs.  
+* ``getEconomyRobAttempts():`` Returns the number of robbery attempts made.  
+* ``getEconomyRobSuccess():`` Returns the number of successful robberies.  
+* ``getEconomyRobbed():`` Returns how many times the user has been robbed.
