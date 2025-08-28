@@ -13,6 +13,5 @@
      * [Custom Emojis](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Emojis)
      * [Cache](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Cache)
      * [User Data](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/User-Data)
-     * [Discord utils](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Discord-utils)
      * [General utils](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/General-utils)
      * [Rest API](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Rest-API)
