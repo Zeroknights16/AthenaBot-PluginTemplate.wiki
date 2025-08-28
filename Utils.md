@@ -14,6 +14,7 @@ const utils = this.heart.core.util.util;
 const equation = parseInt(eval(this.heart.core.util.util.secureEval('1 * 2 + 5')));
 ```
 
+ㅤ
 * ``.ms(string)`` -  Convert a time string to milliseconds. Format: 12h 2m 15s 262ms   
 -> **returns:** The time in milliseconds.
 ```js
@@ -21,6 +22,7 @@ const equation = parseInt(eval(this.heart.core.util.util.secureEval('1 * 2 + 5')
 const time = this.heart.core.util.util.ms('2m 6s'); 
 ```
 
+ㅤ
 * ``.ms(number)`` -  Convert a milliseconds to a time string.   
 -> **returns:** The time as time string (12h 2m 15s 262ms).
 ```js
@@ -28,12 +30,14 @@ const time = this.heart.core.util.util.ms('2m 6s');
 const time = this.heart.core.util.util.ms(60000); 
 ```
 
+ㅤ
 * ``.resolveTime(string)`` -   Resolve a time string to milliseconds. Format: All you can think of including the one above  
 -> **returns:** The time in milliseconds.
 ```js
 const time = this.heart.core.util.util.resolveTime('1,5h'); 
 ```
 
+ㅤ
 * ``await .sleep(number)`` -  Sleep for a specified amount of time in milliseconds.  
 -> **returns:** A promise that resolves after the sleep time.
 ```js
@@ -41,12 +45,14 @@ const time = this.heart.core.util.util.resolveTime('1,5h');
 await this.heart.core.util.util.sleep(4000);
 ```
 
+ㅤ
 * ``.getRandomElement(array)`` -  Get a random element from an array.  
 -> **returns:** The random element.
 ```js
 const random = this.heart.core.util.util.getRandomElement([1, 2, 3, 4]);
 ```
 
+ㅤ
 * ``.upperCase(string)`` -  Convert the first letter of a string to uppercase.  
 -> **returns:** The modified string.
 ```js
@@ -54,6 +60,7 @@ const random = this.heart.core.util.util.getRandomElement([1, 2, 3, 4]);
 const random = this.heart.core.util.util.upperCase('hello');
 ```
 
+ㅤ
 * ``.generateRandom(number, number, array)`` -  Generate a random string.  
 -> **returns:** The random string.
 ```js
@@ -63,20 +70,26 @@ const random = this.heart.core.util.util.upperCase('hello');
 const id = this.heart.core.util.util.generateRandom(7, 10, ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9']);
 ```
 
+ㅤ
 * ``.isNumber(string)`` -  Check if a string is a number.  
 -> **returns:** `True` if the string is a number, `false` otherwise.
 
+ㅤ
 * ``.isEquation(string)`` -  Check if a string is an equation.  
 -> **returns:** `True` if the string is an equation, `false` otherwise.
 
+ㅤ
 * ``.getRegex(string)`` -  Get a regular expression object.  
 -> **returns:** The regular expression object.
 
+ㅤ
 * ``.validateHex(string)`` -  Validate a hex color code.  
 -> **returns:** `True` if the hex color code is valid, `false` otherwise.
 
+ㅤ
 * ``.isPicture(string)`` -  Check if a file is a picture based on its extension.  
 -> **returns:** `True` if the file is a picture, `false` otherwise.
 
+ㅤ
 * ``.validateURL(string)`` -  Validate a URL.  
 -> **returns:** `True` if the URL is valid, `false` otherwise.
