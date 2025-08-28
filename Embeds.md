@@ -61,10 +61,38 @@ const embed = this.heart.core.util.discord.resolveEmbed(embedConfiguration, plac
 interaction.reply({ embeds: [embed] });
 ```
 
-The **embed configuration** is the most important part. It follows the official **Embed JSON representation** that you’re already familiar with.  This works just like the configuration in our `language` file. If you need help understanding the embed structure, you can use an online embed builder [here](https://embed.dan.onl/).  
+The **embed configuration** is the most important part. It follows the official **Embed JSON representation** that you’re already familiar with.  This works just like the configuration in our `language` file. If you need help understanding the JSON representation, you can use an online embed builder like this one [here](https://embed.dan.onl/).  
 
-Additionally, Athena provides **four custom fields** to extend the embed functionality:
+Athena provides **four additional custom fields** to extend the embed functionality:
 * ``defaultFooter:`` If set to true, the time when the embed is generated will be set as timestamp
 * ``defaultFooter:`` If set to true, the default footer text from your common.json config will be used, e.g. ``Iynx Discord Bot``
 * ``guildIcon:`` If set to true & the guild instance is provided to the ``.resolveEmbed()`` function, the guild icon will be displayed in the embed's thumbnail.
 * ``userIcon:`` If set to true & the user instance is provided to the ``.resolveEmbed()`` function, the user's avatar will be displayed in the embed's thumbnail.
+
+ㅤ  
+But that’s not all! As you can see in the snippet above, the **second parameter** of our function is for **placeholders**. This parameter is an object (it can also be an empty object if no placeholders are needed) with the following structure: ``<placeholder_name>: <placeholder_value>``. 
+Placeholders can be used in your embed by writing `%placeholder_name%` in any of its fields (title, descriptions, image link, ...). This is extremely useful if you want to make your messages configurable via your configuration file. There are no limits to the number of placeholders you can setup and use.  
+
+Athena also provides additional **default placeholders** that work in every embed that are rendered using `.resolveEmbed()`:
+* `%custom_emoji_<number>%` - A list of custom emojis. These can be found at the Discord Developer portal
+* `%user%` - Username
+* `%user_display%` - Displayname
+* `%user_id%` - User ID
+* `%user_mention%` - User mention
+* `%user_icon%` - User avatar
+* `%user_created%` - User creation date
+* `%user_created_formatted%` - User creation date formatted
+* `%user_joined%` - User join date
+* `%user_joined_formatted%` - User join date formatted
+* `%guild%` - Guild name
+* `%guild_id%` - Guild ID
+* `%guild_icon%` - Guild icon
+* `%random_int_<max_number>%` - Random integer
+* `%random_string_<length>%` - Random string
+* `%current_date%` - Current date ('YYYY-MM-DD)
+* `%current_time%` - Current time formatted, (HH:mm)
+* `%current_time_seconds%` - Current time formatted, (HH:mm:ss)
+* `%current_datetime%` - Current date and time formatted, (YYYY-MM-DD HH:mm)
+* `%current_iso%` - Current date in ISO format (2025-06-02T00:00:00Z)
+
+``(!)`` All `%user_...%` placeholders only work if a **user instance** is provided to the `.resolveEmbed()` function. The same applies for `%guild_...%` placeholders and a **guild instance**. If a user or guild is not available set these to `null`. Be aware that the associated placeholders will not be replaced in this case.
