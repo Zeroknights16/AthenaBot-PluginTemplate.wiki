@@ -38,7 +38,7 @@ The text you pass in will be included as the **description** of the warning embe
 ㅤ
 
 ### Other Embeds
-Not every message should be an error or warning. This embed type is used for general information, notifications, or any other messages that don’t fall under the **Error** or **Warning** categories.  
+Not every message should be an error or warning. This embed type is used for general information, notifications, or any other messages that don’t fall under the **Error** or **Warning** categories. Let's take a look at the following snippet: 
 ```js
 const embedConfiguration = {
      // Embed JSON representation
