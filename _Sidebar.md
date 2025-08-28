@@ -7,12 +7,12 @@
 * [MongoDB Models](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Creating-MongoDB-Models)
 * [Schedules](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Creating-Schedules)
 * [Internal API](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Internal-API)
-     * Plugins
-     * Configs
-     * Embeds
-     * Discord utils
-     * General utils
-     * Emojis
-     * Cache
-     * User Data
-     * Rest API
+     * [Plugins](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Plugins)
+     * [Configs](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Configs)
+     * [Embeds](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Embeds)
+     * [Custom Emojis](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Emojis)
+     * [Cache](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Cache)
+     * [User Data](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/User-Data)
+     * [Discord utils](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Discord-utils)
+     * [General utils](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/General-utils)
+     * [Rest API](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Rest-API)
