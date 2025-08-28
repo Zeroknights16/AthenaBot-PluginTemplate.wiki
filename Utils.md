@@ -29,26 +29,23 @@ const utils = this.heart.core.util.util;
 * ``.upperCase(string)`` -  Convert the first letter of a string to uppercase.  
 -> **returns:** The modified string.
 
-* ``.generateRandom(string)`` -  
--> **returns:** 
+* ``.generateRandom(number, number, array)`` -  Generate a random string.  
+-> **returns:** The random string.
 
-* ``.isNumber(string)`` -  
--> **returns:** 
+* ``.isNumber(string)`` -  Check if a string is a number.  
+-> **returns:** `True` if the string is a number, `false` otherwise.
 
-* ``.isEquation(string)`` -  
--> **returns:** 
+* ``.isEquation(string)`` -  Check if a string is an equation.  
+-> **returns:** `True` if the string is an equation, `false` otherwise.
 
-* ``.getRegex(string)`` -  
--> **returns:** 
+* ``.getRegex(string)`` -  Get a regular expression object.
+-> **returns:** The regular expression object.
 
-* ``.validateHex(string)`` -  
--> **returns:** 
+* ``.validateHex(string)`` -  Validate a hex color code.
+-> **returns:** `True` if the hex color code is valid, `false` otherwise.
 
-* ``.searchAlgorithm(string)`` -  
--> **returns:** 
+* ``.isPicture(string)`` -  Check if a file is a picture based on its extension.
+-> **returns:** `True` if the file is a picture, `false` otherwise.
 
-* ``.isPicture(string)`` -  
--> **returns:** 
-
-* ``.validateURL(string)`` -  
--> **returns:** 
+* ``.validateURL(string)`` -  Validate a URL.
+-> **returns:** `True` if the URL is valid, `false` otherwise.
