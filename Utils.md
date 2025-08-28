@@ -23,7 +23,7 @@ const utils = this.heart.core.util.util;
 * ``await .sleep(number)`` -  Sleep for a specified amount of time in milliseconds.  
 -> **returns:** A promise that resolves after the sleep time.
 
-* ``.getRandomElement(array)`` -  Get a random element from an array.
+* ``.getRandomElement(array)`` -  Get a random element from an array.  
 -> **returns:** The random element.
 
 * ``.upperCase(string)`` -  Convert the first letter of a string to uppercase.  
@@ -38,14 +38,14 @@ const utils = this.heart.core.util.util;
 * ``.isEquation(string)`` -  Check if a string is an equation.  
 -> **returns:** `True` if the string is an equation, `false` otherwise.
 
-* ``.getRegex(string)`` -  Get a regular expression object.
+* ``.getRegex(string)`` -  Get a regular expression object.  
 -> **returns:** The regular expression object.
 
-* ``.validateHex(string)`` -  Validate a hex color code.
+* ``.validateHex(string)`` -  Validate a hex color code.  
 -> **returns:** `True` if the hex color code is valid, `false` otherwise.
 
-* ``.isPicture(string)`` -  Check if a file is a picture based on its extension.
+* ``.isPicture(string)`` -  Check if a file is a picture based on its extension.  
 -> **returns:** `True` if the file is a picture, `false` otherwise.
 
-* ``.validateURL(string)`` -  Validate a URL.
+* ``.validateURL(string)`` -  Validate a URL.  
 -> **returns:** `True` if the URL is valid, `false` otherwise.
