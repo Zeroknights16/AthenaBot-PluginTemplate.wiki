@@ -7,9 +7,9 @@ All custom emojis are available in embeds rendered with `.resolveEmbed()`. You c
 
 If you want to use an emoji outside of embeds (e.g., in **buttons** or **messages**), you can retrieve the full emoji and use it directly, like this:  
 ```js
-const emoji = this.heart.core.discord.core.emoji.manager.getEmoji(<emoji_number>);
+const emoji = this.heart.core.discord.core.emoji.manager.getEmoji('<emoji_number>');
 
 // Example
-const emoji = this.heart.core.discord.core.emoji.manager.getEmoji(10);
-interaction.reply({ content: `${emoji}, Hey there!` });
+const testEmoji = this.heart.core.discord.core.emoji.manager.getEmoji(10);
+interaction.reply({ content: `${testEmoji}, Hey there!` });
 ```
