@@ -11,7 +11,6 @@ Error embeds are primarily used inside `try-catch` blocks. You may have already 
 
 ```js
 const errorEmbed = this.heart.core.util.discord.generateErrorEmbed(`${userMention(interaction.user.id)}, something went wrong!`);
-
 interaction.reply({ embeds: [errorEmbed] });
 ````
 
