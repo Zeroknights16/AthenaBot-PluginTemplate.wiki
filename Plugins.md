@@ -27,3 +27,17 @@ const command = this.heart.core.discord.core.command.manager.get('<command_name>
 const event = this.heart.core.discord.core.event.manager.get('<event_name>');
 const schedule = this.heart.core.discord.core.schedule.manager.get('<schedule_name>');
 ```
+
+ㅤ
+#### Functions
+- `plugin.getName()`: Returns the name of the plugin.  
+- `plugin.getAuthor()`: Returns the author of the plugin.  
+- `plugin.getVersion()`: Returns the version of the plugin.  
+- `plugin.getPriority()`: Returns the plugin’s load priority.  
+- `plugin.getDependencies()`: Returns a list of required plugin dependencies.  
+- `plugin.getSoftDependencies()`: Returns a list of optional (soft) dependencies.  
+- `plugin.getNodeDependencies()`: Returns a list of required Node.js dependencies.  
+- `plugin.getChannelNames()`: Returns the names of the plugin’s registered channels.  
+- `plugin.setDisabled()`: Disables the plugin.  
+- `plugin.setEnabled()`: Enables the plugin.  
+- `plugin.isEnabled()`: Returns `true` if the plugin is enabled, `false` otherwise. 
