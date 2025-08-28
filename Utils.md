@@ -1,4 +1,4 @@
-This page explains how to work with the internal Utils API.
+This page explains how to work with the internal Utils API. This page covers the most important ones.
 
 ## Utils API
 To fetch the util manager add the following snippet:
