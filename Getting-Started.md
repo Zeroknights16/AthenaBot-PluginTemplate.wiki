@@ -7,7 +7,7 @@ This page explains how to create your own plugin for **AthenaBot** using the [Pl
 ---
 
 ## 1. Setting up your Editor
-If you are using Visual Studio Code you can import some of the typings by adding the following file to the root directory of AthenaBot. This will display several functions that are available in your files. Create a file called ``jsconfig.json`` with the following content:
+If you are using Visual Studio Code, you can enable typings for AthenaBot by creating a configuration file in the root directory. This will help you see available functions directly in your editor.
 
 ```json
 {
@@ -32,7 +32,7 @@ If you are using Visual Studio Code you can import some of the typings by adding
 
 ㅤ
 
-We are using [Eslint](https://www.npmjs.com/package/eslint) to keep our code as clean as possible. Here's our config file if you want to use the same one. Create a file called ``.eslintrc.json``:
+We also use [Eslint](https://www.npmjs.com/package/eslint) to keep our codebase clean and consistent. If you want to follow the same style rules, create a file called `.eslintrc.json` in the root directory and paste the following:
 ```json
 {
 	"extends": ["eslint:recommended"],
