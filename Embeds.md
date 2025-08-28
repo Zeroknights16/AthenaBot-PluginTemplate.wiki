@@ -35,3 +35,28 @@ interaction.reply({ embeds: [warnEmbed] });
 The function `.generateWarnEmbed()` returns an [EmbedBuilder](https://discord.js.org/docs/packages/builders/main/EmbedBuilder:Class) instance.
 The text you pass in will be included as the **description** of the warning embed preset.
 
+ㅤ
+
+### Other Embeds
+Not every message should be an error or warning. This embed type is used for general information, notifications, or any other messages that don’t fall under the **Error** or **Warning** categories.  
+```js
+const embedConfiguration = {
+     // Embed JSON representation
+     title: "Test",
+     description: "Hello World, I'm testing my first placeholder here %test%. The command was executed by %userId%",
+     color: "red", // html color codes work as well
+
+     // Custom options
+     defaultFooter: true,
+     defaultTimestamp: true,
+     guildIcon: true,
+     userIcon: true, // Only use one of these
+}
+
+const placeholders = {
+     'test': 'Placeholder 1',
+     'userId': interaction.user.id,
+}
+const embed = this.heart.core.util.discord.resolveEmbed(embedConfiguration, placeholders, interaction.guild, interaction.member);
+interaction.reply({ embeds: [embed] });
+```
