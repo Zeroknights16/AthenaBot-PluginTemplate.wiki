@@ -57,7 +57,7 @@ const placeholders = {
      'test': 'Placeholder 1',
      'userId': interaction.user.id,
 }
-const embed = this.heart.core.util.discord.resolveEmbed(embedConfiguration, placeholders, interaction.guild, interaction.member);
+const embed = this.heart.core.util.discord.resolveEmbed(embedConfiguration, placeholders, interaction.guild, interaction.user);
 interaction.reply({ embeds: [embed] });
 ```
 
