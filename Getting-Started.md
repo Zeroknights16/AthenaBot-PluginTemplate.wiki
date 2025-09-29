@@ -122,7 +122,7 @@ const testHandler = require('./src/handler/test.js');
 
 module.exports = class test extends plugin {
 	constructor(heart) {
-		super(heart, { name: 'test', author: 'Zeroknights', version: '1.0.0', priority: 0, dependencies: ['core'], softDependencies: [], nodeDependencies: [], channels: [] });
+		super(heart, { name: 'test', author: 'Zeroknights', version: '1.0.0', priority: 0, dependencies: ['core'], softDependencies: [], nodeDependencies: [], channels: [], dashboard: { cannotDisable: false } });
 	}
 
 	async preLoad() {
@@ -172,6 +172,7 @@ super(heart, { name: 'test', author: 'Zeroknights', version: '1.0.0', priority: 
 * **softDependencies:** List of optional plugin dependencies. These add extra features if the dependency is enabled. If the dependency is not found, nothing will happen.
 * **nodeDependencies:** List of Node.js dependencies that will be installed before loading this plugin. Node dependencies are packages installed using ``npm install <package_name>``. Please make sure not to import this dependency at the top level within the main.js file otherwise your plugin will fail to load.
 * **channels:** Please keep this list empty. Custom plugins currently do not support the channel configuration.
+* **dashboard.cannotDisable:** If set to true, the plugin cannot be disabled at the dashboard.
 
 ㅤ
 ### Config Constructor
