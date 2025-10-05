@@ -171,7 +171,7 @@ super(heart, { name: 'test', author: 'Zeroknights', version: '1.0.0', priority: 
 * **Dependencies:** List of plugin dependencies required for this plugin to run. All plugins depend on the core plugin. If one of the listed plugins is not added to the bot, this plugin will be skipped.
 * **softDependencies:** List of optional plugin dependencies. These add extra features if the dependency is enabled. If the dependency is not found, nothing will happen.
 * **nodeDependencies:** List of Node.js dependencies that will be installed before loading this plugin. Node dependencies are packages installed using ``npm install <package_name>``. Please make sure not to import this dependency at the top level within the main.js file otherwise your plugin will fail to load.
-* **channels:** List of channels that your plugin interacts with. All channels listed here can be configured via the `/setup` command. This system replaces manual channel configuration in your config files (e.g. for logs), similar to how it works in Athena. To register a new channel, add an object to the array like this:
+* **channels:** List of channels that your plugin interacts with. All channels listed here can be configured via Athena's `/setup` command. This system replaces manual channel configuration in your config files (e.g. for logs), similar to how it works in Athena. To register a new channel, add an object to the array like this:
 ```js
 { 'name': 'hello_world', 'description': 'Test Description' }
 ```
