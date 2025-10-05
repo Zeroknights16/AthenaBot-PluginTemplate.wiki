@@ -180,7 +180,7 @@ The channel ID set by the user can then be retrieved using:
 const channelId = this.heart.core.database.config.getChannel('<your_channel_name>')
 ```
 This method returns ``null`` or an empty string (``''``) if no channel has been configured.
-* **dashboard.cannotDisable:** If set to true, the plugin cannot be disabled at the dashboard.
+* **dashboard.cannotDisable:** If set to ``true``, the plugin cannot be disabled at the dashboard.
 
 ㅤ
 ### Config Constructor
