@@ -177,7 +177,8 @@ super(heart, { name: 'test', author: 'Zeroknights', version: '1.0.0', priority: 
 ```
 The channel ID set by the user can then be retrieved using: 
 ```js
-const channelId = this.heart.core.database.config.getChannel('<your_channel_name>')
+const channelId = this.heart.core.database.config.getChannel('<your_channel_name>');
+const channelId = this.heart.core.database.config.getChannel('hello_world')
 ```
 This method returns ``null`` or an empty string (``''``) if no channel has been configured by the user.
 * **dashboard.cannotDisable:** If set to ``true``, the plugin cannot be disabled at the dashboard.
