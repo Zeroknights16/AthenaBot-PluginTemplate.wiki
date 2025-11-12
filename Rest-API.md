@@ -42,7 +42,7 @@ module.exports = class status extends routeManager {
 To register this file, add the following snippet to the ``load()`` function of your plugin in ``main.js``:
 ```js
 const webApi = this.core.discord.core.plugin.manager.get('web_api');
-webApi.registerRoute(new routeClass());
+webApi.registerRoute(new routeClass(this.heart));
 ```
 
 And you are ready to accept incoming requests!
