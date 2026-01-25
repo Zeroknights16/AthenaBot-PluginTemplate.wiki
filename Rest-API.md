@@ -1,4 +1,4 @@
-This page explains how to work with the Rest API.
+This page explains how to create and use custom HTTP API routes for your AthenaBot plugin.
 
 # Rest API
 ## Running API Calls
