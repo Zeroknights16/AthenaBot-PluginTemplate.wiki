@@ -11,9 +11,6 @@ Depending on the restrictions configured for each API route, the **IP address** 
 ㅤ
 
 ## Adding Custom API Routes
-API routes allow your plugin to expose endpoints such as GET, POST, PUT, or DELETE that can be accessed via HTTP requests.
-
-ㅤ
 ### 1. Setting up the Route File
 
 * Create a new route file inside your plugin directory: ``/plugins/<plugin_name>/src/routes/``
