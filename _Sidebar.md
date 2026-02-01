@@ -6,6 +6,7 @@
 * [Handlers](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Creating-Handlers)
 * [MongoDB Models](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Creating-MongoDB-Models)
 * [Schedules](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Creating-Schedules)
+* [Rest API](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Rest-API)
 * [Internal API](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Internal-API)
      * [Plugins](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Plugins)
      * [Configs](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Configs)
@@ -14,5 +15,4 @@
      * [Cache](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Cache)
      * [User Data](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/User-Data)
      * [Utils](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Utils)
-     * [Rest API](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Rest-API)
 * [Athena Plugin Integration](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/AthenaBot-Plugin-Integration)
