@@ -15,3 +15,4 @@
      * [User Data](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/User-Data)
      * [Utils](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Utils)
      * [Rest API](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Rest-API)
+* [Athena Plugin Integration]()
