@@ -16,3 +16,4 @@
      * [Utils](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Utils)
      * [Rest API](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Rest-API)
 * [Athena Plugin Integration](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/AthenaBot-Plugin-Integration)
+     * [Moderation](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Moderation-Plugin)
