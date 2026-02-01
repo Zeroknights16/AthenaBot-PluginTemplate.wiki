@@ -4,7 +4,22 @@ This page explains how to work with the internal User Data API.
 Working with user data can be tricky, especially when multiple plugins attempt to update the same data at the same time. To prevent data loss, Athena caches all pending changes before applying them. Saving user data itself is not complicated, but it requires a proper understanding of the system.  
 For this reason, we won’t cover the saving process in this documentation. If you want to learn how to do this safely, please create a ticket in our **Support Discord**.
 
-### Data Builder
+ㅤ
+
+### Fetch Data
+Fetching user data with AthenaBot is super straightforward but is important to mention that please never fetch user data directly using MongoDB functions. Doing so can cause cache and database desyncs, which may lead to data loss.
+To fetch user data to the following:
+```js
+const userDoc = await this.heart.core.database.userData.get(<guild_id>, <user_id>);
+```
+
+This function will always return the full user dataset. If no data is saved yet, it will return the default structure. To see all available properties, just log the ``userDoc`` variable and explore what you need.
+
+ㅤ
+
+To make working with this data even easier, you can use the following builder.
+
+### Fetch Data - Data Builder
 Athena’s API provides a dedicated class to work with cached **userData**. To create an instance for a specific user, use:  
 ```js
 const userData = this.heart.core.database.userData.getUserDataBuilder('<user_id>');
@@ -124,3 +139,20 @@ That’s it! Now you’re ready to use all of the following functions:
 * ``getEconomyRobAttempts():`` Returns the number of robbery attempts made.  
 * ``getEconomyRobSuccess():`` Returns the number of successful robberies.  
 * ``getEconomyRobbed():`` Returns how many times the user has been robbed.
+
+ㅤ
+
+### Modify Data
+If you want to modify user data, it’s recommended not to use the builder. Let's consider this example:
+```js
+// Get User Data
+const userDoc = await this.heart.core.database.userData.get(<guild_id>, <user_id>);
+
+// Modify User Data
+userDoc.calltime += Date.now() - this.data[id];
+
+// Save User Data
+this.heart.core.database.userData.save(<guild_id>, <user_id>, { calltime: userDoc.calltime });
+```
+
+The third parameter tells AthenaBot what to update. It’s an object where the keys are the property names in the user data, and the values are the updated values you want to save. This will update the cache accordingly. It's important to keep in mind that the value you provide will be set exactly as is. AthenaBot won't automatically add to it or modify it in any way, you need to do any calculations before saving the data.
