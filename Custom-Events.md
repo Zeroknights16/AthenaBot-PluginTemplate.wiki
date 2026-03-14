@@ -37,7 +37,9 @@ module.exports = class myLevelUpListener extends event {
 - **bypassRestrictions**: Keep `true`.
 - **permissionLevel**: Keep `null` for Athena custom events.
 
-(!) For custom events, the important value is `event.discord`. It must exactly match the emitted event name.
+`(!)` For custom events, the important value is `event.discord`. It must exactly match the emitted event name.
+
+ㅤ
 
 ## 2. Running the Event (Emit + Response)
 
@@ -67,12 +69,16 @@ async execute(userId, newLevel) {
 }
 ```
 
+ㅤ
+
 ## 3. Additional Information
 
 - Event names are case-sensitive.
 - Do not rename athena:* events unless all emitters and listeners are updated together.
 - IDs are Discord snowflakes (string) unless the event signature states otherwise.
 - Object payloads (ticket/application/errorInterface) should be treated as internal APIs that may evolve.
+
+ㅤ
 
 ## 4. Athena Custom Event Catalog
 
