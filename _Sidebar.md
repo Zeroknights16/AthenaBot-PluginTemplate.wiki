@@ -10,7 +10,7 @@
 * [Internal API](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Internal-API)
      * [Plugins](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Plugins)
      * [Configs](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Configs)
-     * [Custom Events](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Test)
+     * [Custom Events](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Custom-Events)
      * [Embeds](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Embeds)
      * [Custom Emojis](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Emojis)
      * [Cache](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Cache)
