@@ -3,8 +3,8 @@ This page explains how to run Athena custom events for your AthenaBot plugin.
 ## 1. Setting up the Event File
 
 1. Create a new event file in /plugins/<plugin_name>/src/events/.
-2. Name the file with a unique event listener name (example: myLevelUpListener.js).
-3. Set event.discord to the Athena custom event name you want to listen to (example: athena:levelUp).
+2. Name the file with a unique event listener name (example: `myLevelUpListener.js`).
+3. Set `event.discord` to the Athena custom event name you want to listen to (example: `athena:levelUp`).
 
 Example:
 
