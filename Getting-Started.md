@@ -122,7 +122,7 @@ const testHandler = require('./src/handler/test.js');
 
 module.exports = class test extends plugin {
 	constructor(heart) {
-		super(heart, { name: 'test', author: 'Zeroknights', version: '1.0.0', priority: 0, dependencies: ['core'], softDependencies: [], nodeDependencies: [], channels: [], dashboard: { cannotDisable: false } });
+		super(heart, { name: 'test', author: 'Zeroknights', version: '1.0.0', requiredAthenaVersion: '2.2.0', priority: 0, dependencies: ['core'], softDependencies: [], nodeDependencies: [], channels: [], dashboard: { cannotDisable: false } });
 	}
 
 	async preLoad() {
@@ -167,6 +167,7 @@ super(heart, { name: 'test', author: 'Zeroknights', version: '1.0.0', priority: 
 * **Name:** Your plugin name. Make sure this is a unique plugin name.
 * **Author:** Your username.
 * **Version:** Your plugin version.
+* **RequiredAthenaVersion:** Specifies the minimum AthenaBot version needed for the plugin. If the bot’s version does not meet this requirement, the plugin will be automatically disabled.
 * **Priority:** The higher the number, the earlier your plugin will be loaded. This is useful if your plugin is a dependency of another plugin and needs to be loaded first. Be careful though, as incorrect usage can break the bot.
 * **Dependencies:** List of plugin dependencies required for this plugin to run. All plugins depend on the core plugin. If one of the listed plugins is not added to the bot, this plugin will be skipped.
 * **softDependencies:** List of optional plugin dependencies. These add extra features if the dependency is enabled. If the dependency is not found, nothing will happen.
