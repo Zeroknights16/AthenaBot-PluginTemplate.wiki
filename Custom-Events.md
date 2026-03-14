@@ -43,12 +43,12 @@ module.exports = class myLevelUpListener extends event {
 
 ## 2. Running the Event (Emit + Response)
 
-Athena events are not fired by Discord.js. You run them by calling Athena eventManager.emitSafe from your feature logic.
+Athena events are not fired by Discord.js. You run them by calling Athena `eventManager.emitSafe` from your feature logic.
 
 Example emitter:
 
 ```js
-// Example: after level-up logic is completed
+// Example: after levelup logic is completed
 const didEmit = await this.heart.manager.discord.eventManager.emitSafe('athena:levelUp', userId, newLevel);
 if (!didEmit) {
 	this.heart.core.console.log(this.heart.core.console.type.warn, 'Event levelUp emitted but no listener was registered');
@@ -73,8 +73,8 @@ async execute(userId, newLevel) {
 
 ## 3. Additional Information
 
-- Event names are case-sensitive.
-- Do not rename athena:* events unless all emitters and listeners are updated together.
+- Event names are **case-sensitive**.
+- Do not rename `athena:*` events unless all emitters and listeners are updated together.
 - IDs are Discord snowflakes (string) unless the event signature states otherwise.
 - Object payloads (ticket/application/errorInterface) should be treated as internal APIs that may evolve.
 
