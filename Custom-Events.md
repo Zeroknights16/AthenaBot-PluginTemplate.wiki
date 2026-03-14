@@ -30,39 +30,28 @@ module.exports = class myLevelUpListener extends event {
 
 ### Parameters
 
-- name: Unique identifier for your listener file.
-- discord: The Athena custom event name (example: athena:levelUp).
-- bypassManager: Keep false unless you fully understand the side effects.
-- dm: Only relevant for Discord interaction events. Keep false for Athena custom events.
-- bypassRestrictions: Keep true.
-- permissionLevel: Only relevant for Discord interaction events. Keep null for Athena custom events.
+- **name**: Unique identifier for your listener file.
+- **discord**: The Athena custom event name (example: athena:levelUp).
+- **bypassManager**: Keep `false` unless you fully understand the side effects.
+- **dm**: Keep `false` for Athena custom events.
+- **bypassRestrictions**: Keep `true`.
+- **permissionLevel**: Keep `null` for Athena custom events.
 
-(!) For custom events, the important value is event.discord. It must exactly match the emitted event name.
+(!) For custom events, the important value is `event.discord`. It must exactly match the emitted event name.
 
 ## 2. Running the Event (Emit + Response)
 
-Custom events are not fired by Discord.js. You run them by calling Athena eventManager.emitSafe from your feature logic.
+Athena events are not fired by Discord.js. You run them by calling Athena eventManager.emitSafe from your feature logic.
 
 Example emitter:
 
 ```js
 // Example: after level-up logic is completed
 const didEmit = await this.heart.manager.discord.eventManager.emitSafe('athena:levelUp', userId, newLevel);
-
 if (!didEmit) {
-	this.heart.core.console.log(this.heart.core.console.type.warn, 'Event emitted but no listener was registered');
+	this.heart.core.console.log(this.heart.core.console.type.warn, 'Event levelUp emitted but no listener was registered');
 }
 ```
-
-What happens when emitSafe is called:
-
-- Athena finds listeners where event.discord matches the event name.
-- Athena executes each listener with the payload in the same argument order.
-- Athena skips disabled listeners/plugins.
-- Athena catches and logs errors per listener.
-- Athena returns true when at least one listener existed, otherwise false.
-
-(!) Payload order must match exactly.
 
 If you emit:
 
