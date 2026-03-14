@@ -82,9 +82,7 @@ async execute(userId, newLevel) {
 
 ## 4. Athena Custom Event Catalog
 
-Signatures are shown as:
-
-- EventName(arg1, arg2, ...)
+`(!)` **Signatures are shown as:** `EventName(arg1, arg2, ...)`
 
 ### Core
 
