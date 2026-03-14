@@ -1,7 +1,5 @@
 This page explains how to run Athena custom events for your AthenaBot plugin.
 
-Assumption: you already know how regular Discord event listeners work.
-
 ## 1. Setting up the Event File
 
 1. Create a new event file in /plugins/<plugin_name>/src/events/.
