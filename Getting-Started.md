@@ -162,7 +162,7 @@ module.exports = class test extends plugin {
 
 ### Class Constructor
 ```js
-super(heart, { name: 'test', author: 'Zeroknights', version: '1.0.0', priority: 0, dependencies: ['core'], softDependencies: [], nodeDependencies: [], channels: [], dashboard: { cannotDisable: false } });
+super(heart, { name: 'test', author: 'Zeroknights', version: '1.0.0', requiredAthenaVersion: '2.2.0', priority: 0, dependencies: ['core'], softDependencies: [], nodeDependencies: [], channels: [], dashboard: { cannotDisable: false } });
 ```
 * **Name:** Your plugin name. Make sure this is a unique plugin name.
 * **Author:** Your username.
