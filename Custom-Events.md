@@ -86,45 +86,45 @@ async execute(userId, newLevel) {
 
 ### Core
 
-- athena:error(errorInterface)
+- `athena:error`(errorInterface)
 
-### Economy + progression
+### Economy
 
-- athena:levelUp(userId, level)
-- athena:bankUpgrade(userId, bankLevel)
-- athena:shopPurchase(userId, itemId, cost)
-- athena:jobUpgrade(userId, jobKey, jobLevel)
-- athena:lootboxRollPurchase(userId, purchasedRolls)
-- athena:lootboxOpen(userId, rewardType, rewardAmount)
-- athena:questClaim(userId, period, finishedQuestCount, rewards)
-- athena:rankUpgrade(userId, newRank)
+- `athena:bankUpgrade`(userId, bankLevel)
+- `athena:shopPurchase`(userId, itemId, cost)
+- `athena:jobUpgrade`(userId, jobKey, jobLevel)
+- `athena:lootboxRollPurchase`(userId, purchasedRolls)
+- `athena:lootboxOpen`(userId, rewardType, rewardAmount)
+- `athena:questClaim`(userId, period, finishedQuestCount, rewards)
+- `athena:rankUpgrade`(userId, newRank)
 
 ### Fun
 
-- athena:countingGameSuccess(userId, counterValue)
-- athena:countingGameFail(userId, evaluatedInput, expectedCounter)
-- athena:hangmanEnd(userId, won, streak, winStreakCurrent)
-- athena:higherLowerEnd(userId, streak, highscore)
-- athena:starboardSend(userId, messageId, reactionCount)
-- athena:starboardReaction(userId, messageId, reactionCount)
+- `athena:levelUp`(userId, level)
+- `athena:countingGameSuccess`(userId, counterValue)
+- `athena:countingGameFail`(userId, evaluatedInput, expectedCounter)
+- `athena:hangmanEnd`(userId, won, streak, winStreakCurrent)
+- `athena:higherLowerEnd`(userId, streak, highscore)
+- `athena:starboardSend`(userId, messageId, reactionCount)
+- `athena:starboardReaction`(userId, messageId, reactionCount)
 
 ### Giveaway
 
-- athena:giveawayEnter(userId, giveawayMessageId, entryCount)
-- athena:giveawayLeave(userId, giveawayMessageId, entryCount)
+- `athena:giveawayEnter`(userId, giveawayMessageId, entryCount)
+- `athena:giveawayLeave`(userId, giveawayMessageId, entryCount)
 
 ### Join to create (temp voice)
 
-- athena:tempVoiceCreate(voiceChannelId, ownerUserId, sourceChannelId)
-- athena:tempVoiceDelete(voiceChannelId, ownerUserId)
-- athena:tempVoiceOwnerChange(voiceChannelId, previousOwnerUserId, newOwnerUserId)
-- athena:tempVoiceOwnerSet(voiceChannelId, executorUserId, newOwnerUserId)
-- athena:tempVoiceName(voiceChannelId, executorUserId, newName)
-- athena:tempVoiceLimit(voiceChannelId, executorUserId, newLimit)
-- athena:tempVoiceVisibility(voiceChannelId, executorUserId, visibility)
-- athena:tempVoiceKick(voiceChannelId, executorUserId, targetUserId)
-- athena:tempVoiceBlacklist(voiceChannelId, executorUserId, targetUserId)
-- athena:tempVoiceUnblacklist(voiceChannelId, executorUserId, targetUserId)
+- `athena:tempVoiceCreate`(voiceChannelId, ownerUserId, sourceChannelId)
+- `athena:tempVoiceDelete`(voiceChannelId, ownerUserId)
+- `athena:tempVoiceOwnerChange`(voiceChannelId, previousOwnerUserId, newOwnerUserId)
+- `athena:tempVoiceOwnerSet`(voiceChannelId, executorUserId, newOwnerUserId)
+- `athena:tempVoiceName`(voiceChannelId, executorUserId, newName)
+- `athena:tempVoiceLimit`(voiceChannelId, executorUserId, newLimit)
+- `athena:tempVoiceVisibility`(voiceChannelId, executorUserId, visibility)
+- `athena:tempVoiceKick`(voiceChannelId, executorUserId, targetUserId)
+- `athena:tempVoiceBlacklist`(voiceChannelId, executorUserId, targetUserId)
+- `athena:tempVoiceUnblacklist`(voiceChannelId, executorUserId, targetUserId)
 
 ### Management
 
