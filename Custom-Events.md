@@ -1,5 +1,3 @@
-# Running Athena Custom Events
-
 This page explains how to run Athena custom events for your AthenaBot plugin.
 
 Assumption: you already know how regular Discord event listeners work.
