@@ -31,7 +31,7 @@ module.exports = class myLevelUpListener extends event {
 ### Parameters
 
 - **name**: Unique identifier for your listener file.
-- **discord**: The Athena custom event name (example: athena:levelUp).
+- **discord**: The Athena custom event name (example: `athena:levelUp`).
 - **bypassManager**: Keep `false` unless you fully understand the side effects.
 - **dm**: Keep `false` for Athena custom events.
 - **bypassRestrictions**: Keep `true`.
