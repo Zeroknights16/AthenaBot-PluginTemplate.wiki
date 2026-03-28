@@ -1,6 +1,6 @@
 This page explains how plugins can ship custom dashboard pages.
 
-# Creating Custom Dashboard Pages
+---
 ## 1. How loading works
 When Athena starts and the dashboard is enabled, it checks every loaded plugin for:
 
