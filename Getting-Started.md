@@ -221,6 +221,8 @@ if (!loadHelloConfig) {
 * **Line 1:** Always keep the `heart` object for the config manager. (Leave this as it is)
 * **Line 2:** ``name`` is the config name. In this example, your config is called ``hello``. The default config must be placed in the `/plugins/<plugin_name>/data/configs/` directory. The file name must follow this format: ``en-<config_name>.json5``. Example: ``en-hello.json5``. You can find the default config file in your plugin template.
 * **Line 3-17:** This is the important part. It defines the structure of your plugin configuration file. Let's take a look at the default config in the plugin template.
+
+``(!)`` **Important:** Your configuration file must start with a top-level ``config`` object.
 ```js
 {
     // You can comment here,
