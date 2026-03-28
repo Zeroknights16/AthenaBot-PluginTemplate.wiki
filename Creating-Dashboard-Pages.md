@@ -13,7 +13,7 @@ If present, Athena copies your plugin dashboard files into the main dashboard ap
 ## 2. Required manifest
 Create:
 
-- /plugins/<plugin_name>/src/dashboard/addon.json
+- `/plugins/<plugin_name>/src/dashboard/addon.json`
 
 Example:
 ```json
