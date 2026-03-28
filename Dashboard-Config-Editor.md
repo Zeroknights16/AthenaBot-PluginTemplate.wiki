@@ -61,16 +61,16 @@ Common field settings:
 ## 4. Useful config types
 The dashboard supports many built-in types. For custom plugin schemas, the most common are:
 
-- type 0: string input
-- type 1: number input
-- type 2: boolean toggle/choice
-- type 3: array of strings
-- type 4: array of numbers
-- type 5: array of booleans
-- type 10: This type is used to define a new group of related settings
-- type 1000: array of objects (schema-driven)
-- type 1001: dynamic object where each key maps to an array of schema-driven objects
-- type 1002: dynamic object where each key maps to a single object (schema-driven)
+- type `0`: string input
+- type `1`: number input
+- type `2`: boolean toggle/choice
+- type `3`: array of strings
+- type `4`: array of numbers
+- type `5`: array of booleans
+- type `10`: This type is used to define a new group of related settings
+- type `1000`: array of objects (schema-driven)
+- type `1001`: dynamic object where each key maps to an array of schema-driven objects
+- type `1002`: dynamic object where each key maps to a single object (schema-driven)
 
 ### Type mapping for nested types (1000/1001/1002 schema fields)
 
