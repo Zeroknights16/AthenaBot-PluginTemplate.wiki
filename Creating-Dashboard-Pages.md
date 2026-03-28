@@ -8,6 +8,8 @@ When Athena starts and the dashboard is enabled, it checks every loaded plugin f
 
 If present, Athena copies your plugin dashboard files into the main dashboard app and adds your addon to the sidebar automatically.
 
+ㅤ
+
 ## 2. Required manifest
 Create:
 
@@ -33,6 +35,8 @@ Optional fields:
 
 `slug` should be lowercase kebab-case and should not change after release, otherwise old links/bookmarks break.
 
+ㅤ
+
 ## 3. Folder structure
 Use this structure inside your plugin:
 
@@ -53,6 +57,8 @@ How each folder is used:
 - components/: Copied to `dashboard/components/addons/<slug>/...`
 - api/: Copied to `dashboard/app/api/addons/<slug>/...`
 
+ㅤ
+
 ## 4. Route and imports
 For addon slug `template-addon`:
 - `src/dashboard/pages/page.jsx` becomes `/addons/template-addon`
@@ -66,6 +72,8 @@ import HelloCard from '../../../../components/addons/template-addon/HelloCard';
 If you rename `slug`, update imports that include the old slug path.
 
 The dashboard currently maps addon icons using a fixed icon map. If you use a custom icon key that is not available there, the UI falls back to `TbPlug`.
+
+ㅤ
 
 ## 5. Fetching plugin data
 The most common pattern is reading your plugin config through Web API dashboard routes:
