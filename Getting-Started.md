@@ -107,7 +107,10 @@ AthenaBot/
 │   ├── MyFirstPlugin/
 │   │   ├── main.js
 │   │   ├── data/
+│   │   │   ├── configs/
+│   │   │   └── dashboard/
 │   │   └── src/
+│   │       └── dashboard/
 ```
 
 ㅤ
@@ -129,7 +132,7 @@ module.exports = class test extends plugin {
 		this.heart.core.console.log(this.heart.core.console.type.startup, 'The plugin is pre-loading now...');
 		const helloConfig = new this.heart.core.discord.core.config.interface(
 			this.heart,
-			{ name: 'hello', plugin: this.getName() },
+			{ name: 'hello', plugin: this.getName(), dashboardConfigurable: true },
 			{
 				config: {
 					bot_name: undefined,
@@ -140,6 +143,8 @@ module.exports = class test extends plugin {
 						info_command: undefined,
 						ticket_inactivity_event: undefined,
 					},
+					dashboard_panels: undefined,
+					alert_rules: undefined,
 				}
 			},
 		);
@@ -201,9 +206,11 @@ const helloConfig = new this.heart.core.discord.core.config.interface(
 10				info_command: undefined,
 11				ticket_inactivity_event: undefined,
 12			},
-13		}
-14	},
-15 );
+13			dashboard_panels: undefined,
+14			alert_rules: undefined,
+15		}
+16	},
+17 );
 const loadHelloConfig = await this.heart.core.discord.core.config.manager.load(helloConfig);
 if (!loadHelloConfig) {
 	this.setDisabled();
@@ -212,8 +219,8 @@ if (!loadHelloConfig) {
 }
 ```
 * **Line 1:** Always keep the `heart` object for the config manager. (Leave this as it is)
-* **Line 2:** ``name`` is the config name. In this example, your config is called ``test``. The default config must be placed in the `/plugins/<plugin_name>/data/configs/` directory. The file name must follow this format: ``en-<config_name>.json5``. Example: ``en-test.json5``. You can find the default config file in your plugin template.
-* **Line 3-15:** This is the important part. It defines the structure of your plugin configuration file. Let's take a look at the default config in the plugin template.
+* **Line 2:** ``name`` is the config name. In this example, your config is called ``hello``. The default config must be placed in the `/plugins/<plugin_name>/data/configs/` directory. The file name must follow this format: ``en-<config_name>.json5``. Example: ``en-hello.json5``. You can find the default config file in your plugin template.
+* **Line 3-17:** This is the important part. It defines the structure of your plugin configuration file. Let's take a look at the default config in the plugin template.
 ```js
 {
     // You can comment here,
@@ -238,6 +245,22 @@ if (!loadHelloConfig) {
             info_command: 'member',
             ticket_inactivity_event: 'everyone',
         },
+
+		dashboard_panels: [{
+			name: 'Welcome',
+			channel_id: '000000000000000000',
+			enabled: true,
+			tags: ['intro', 'rules']
+		}],
+
+		alert_rules: {
+			raid_protection: [{
+				role_id: '000000000000000000',
+				threshold: 5,
+				enabled: true,
+				notes: ['Auto lock enabled']
+			}]
+		},
     }
 }
 ```
@@ -259,7 +282,7 @@ When a new plugin version is loaded, AthenaBot automatically updates configurati
 
 What this means for your configuration file:
 * Write your default configuration the way you think is best.
-* Copy the entire config into your `main.js` file at lines 3–15.
+* Copy the entire config into your `main.js` file in the config object shown above.
 * Remove all comments.
 * Set any value that should be configurable to `undefined`.
 * If a config option is an array, set it to `undefined` in `main.js` no matter how the inside of the array looks like.

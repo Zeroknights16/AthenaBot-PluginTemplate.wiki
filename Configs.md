@@ -9,7 +9,7 @@ const config = this.heart.core.discord.core.config.manager.get('<config_name>').
 
 // Common Config
 const commonConfig = this.heart.core.config.common.get()
-````
+```
 
 This will return:
 
