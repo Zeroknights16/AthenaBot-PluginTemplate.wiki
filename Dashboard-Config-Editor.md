@@ -1,6 +1,6 @@
 This page explains how to make your plugin config editable in Athena's dashboard using a dashboard schema file.
 
-# Dashboard Config Editor
+---
 ## 1. Required files
 For a config named `hello`, you need both files:
 
