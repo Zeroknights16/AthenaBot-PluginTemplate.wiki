@@ -26,12 +26,12 @@ Example:
 ```
 
 Required fields:
-- name: Sidebar/page title
-- slug: URL path key (must be unique)
+- **name**: Sidebar/page title
+- **slug**: URL path key (must be unique)
 
 Optional fields:
-- icon: Tabler icon key, defaults to TbPlug
-- description: Subtitle shown in addon layout header
+- **icon**: Tabler icon key, defaults to TbPlug
+- **description**: Subtitle shown in addon layout header
 
 `slug` should be lowercase kebab-case and should not change after release, otherwise old links/bookmarks break.
 
