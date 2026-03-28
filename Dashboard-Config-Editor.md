@@ -9,6 +9,8 @@ For a config named `hello`, you need both files:
 
 If the dashboard schema file is missing, your config is still loaded, but it is not editable in the dashboard config editor.
 
+ㅤ
+
 ## 2. Enabling dashboard editing
 To make your config editable in the dashboard, add the `dashboardConfigurable: true` flag to your config interface constructor:
 
@@ -25,6 +27,8 @@ const helloConfig = new this.heart.core.discord.core.config.interface(
 ```
 
 **Without this flag**, even if you provide a dashboard schema file, your config will not appear in the dashboard config editor. This flag is required to enable dashboard integration for your config.
+
+ㅤ
 
 ## 3. Schema basics
 Your dashboard schema file maps config keys to UI field definitions.
@@ -52,6 +56,8 @@ Common field settings:
 - extra: Optional markdown details shown in the info popover
 - autocomplete: Suggested values for supported field types
 
+ㅤ
+
 ## 4. Useful config types
 The dashboard supports many built-in types. For custom plugin schemas, the most common are:
 
@@ -74,6 +80,8 @@ For type `1000`, `1001`, and `1002` schema fields, the current dashboard mapping
 - `2` => number
 - `3` => boolean
 - `5` => array (tags)
+
+ㅤ
 
 ## 5. New schema-driven types
 ### Type 1000 (array of objects)
@@ -153,6 +161,8 @@ service_configs: {
   }
 }
 ```
+
+ㅤ
 
 ## 6. Keep config and schema in sync
 Your `data/configs/en-hello.json5` defaults and `data/dashboard/en-hello.json` schema should describe the same keys.
