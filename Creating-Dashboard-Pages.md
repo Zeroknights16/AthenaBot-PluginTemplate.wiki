@@ -4,7 +4,7 @@ This page explains how plugins can ship custom dashboard pages.
 ## 1. How loading works
 When Athena starts and the dashboard is enabled, it checks every loaded plugin for:
 
-- /plugins/<plugin_name>/src/dashboard/addon.json
+- `/plugins/<plugin_name>/src/dashboard/addon.json`
 
 If present, Athena copies your plugin dashboard files into the main dashboard app and adds your addon to the sidebar automatically.
 
