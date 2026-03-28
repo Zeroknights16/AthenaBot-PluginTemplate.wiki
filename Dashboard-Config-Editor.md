@@ -4,8 +4,8 @@ This page explains how to make your plugin config editable in Athena's dashboard
 ## 1. Required files
 For a config named `hello`, you need both files:
 
-- /plugins/<plugin_name>/data/configs/en-hello.json5
-- /plugins/<plugin_name>/data/dashboard/en-hello.json
+- `/plugins/<plugin_name>/data/configs/en-hello.json5`
+- `/plugins/<plugin_name>/data/dashboard/en-hello.json`
 
 If the dashboard schema file is missing, your config is still loaded, but it is not editable in the dashboard config editor.
 
