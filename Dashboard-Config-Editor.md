@@ -4,8 +4,8 @@ This page explains how to make your plugin config editable in Athena's dashboard
 ## 1. Required files
 For a config named `hello`, you need both files:
 
-- /plugins/<plugin_name>/data/configs/en-hello.json5
-- /plugins/<plugin_name>/data/dashboard/en-hello.json
+- `/plugins/<plugin_name>/data/configs/en-hello.json5`
+- `/plugins/<plugin_name>/data/dashboard/en-hello.json`
 
 If the dashboard schema file is missing, your config is still loaded, but it is not editable in the dashboard config editor.
 
@@ -61,16 +61,16 @@ Common field settings:
 ## 4. Useful config types
 The dashboard supports many built-in types. For custom plugin schemas, the most common are:
 
-- type 0: string input
-- type 1: number input
-- type 2: boolean toggle/choice
-- type 3: array of strings
-- type 4: array of numbers
-- type 5: array of booleans
-- type 10: This type is used to define a new group of related settings
-- type 1000: array of objects (schema-driven)
-- type 1001: dynamic object where each key maps to an array of schema-driven objects
-- type 1002: dynamic object where each key maps to a single object (schema-driven)
+- type `0`: string input
+- type `1`: number input
+- type `2`: boolean toggle/choice
+- type `3`: array of strings
+- type `4`: array of numbers
+- type `5`: array of booleans
+- type `10`: This type is used to define a new group of related settings
+- type `1000`: array of objects (schema-driven)
+- type `1001`: dynamic object where each key maps to an array of schema-driven objects
+- type `1002`: dynamic object where each key maps to a single object (schema-driven)
 
 ㅤ
 

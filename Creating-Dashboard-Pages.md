@@ -4,7 +4,7 @@ This page explains how plugins can ship custom dashboard pages.
 ## 1. How loading works
 When Athena starts and the dashboard is enabled, it checks every loaded plugin for:
 
-- /plugins/<plugin_name>/src/dashboard/addon.json
+- `/plugins/<plugin_name>/src/dashboard/addon.json`
 
 If present, Athena copies your plugin dashboard files into the main dashboard app and adds your addon to the sidebar automatically.
 
@@ -13,7 +13,7 @@ If present, Athena copies your plugin dashboard files into the main dashboard ap
 ## 2. Required manifest
 Create:
 
-- /plugins/<plugin_name>/src/dashboard/addon.json
+- `/plugins/<plugin_name>/src/dashboard/addon.json`
 
 Example:
 ```json
@@ -26,12 +26,12 @@ Example:
 ```
 
 Required fields:
-- name: Sidebar/page title
-- slug: URL path key (must be unique)
+- **name**: Sidebar/page title
+- **slug**: URL path key (must be unique)
 
 Optional fields:
-- icon: Tabler icon key, defaults to TbPlug
-- description: Subtitle shown in addon layout header
+- **icon**: Tabler icon key, defaults to TbPlug
+- **description**: Subtitle shown in addon layout header
 
 `slug` should be lowercase kebab-case and should not change after release, otherwise old links/bookmarks break.
 
