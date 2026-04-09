@@ -84,17 +84,17 @@ Use this when users should add multiple objects with one fixed structure.
     "type": 1000,
     "name": "Dashboard Panels",
     "value_schema": {
-      "name": { "type": 0, "label": "Panel Name", "placeholder": "Welcome", "autocomplete": ["Welcome", "Rules"] },
-      "channel_id": { "type": 0, "label": "Channel ID", "placeholder": "000000000000000000" },
+      "name": { "type": 0, "label": "Panel Name", "autocomplete": ["Welcome", "Rules"] },
+      "channel_id": { "type": 0, "label": "Channel ID" },
       "enabled": { "type": 2, "label": "Enabled", "autocomplete": [true, false] },
-      "tags": { "type": 3, "label": "Tags", "placeholder": "Type and press Enter", "autocomplete": ["staff", "public"] }
+      "tags": { "type": 3, "label": "Tags", "autocomplete": ["staff", "public"] }
     },
     "autocomplete": []
   }
 }
 ```
 
-Data structure:
+Data structure (Example):
 ```json5
 dashboard_panels: [
   {
@@ -131,7 +131,7 @@ Use this when users should create named groups and each group contains an array 
 }
 ```
 
-Data structure:
+Data structure (Example):
 ```json5
 alert_rules: {
   "moderation": [
@@ -177,7 +177,7 @@ Use this when users should create named groups and each group contains a single 
 }
 ```
 
-Data structure:
+Data structure (Example):
 ```json5
 service_configs: {
   "service_a": {
