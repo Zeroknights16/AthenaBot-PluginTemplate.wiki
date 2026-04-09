@@ -72,18 +72,9 @@ The dashboard supports many built-in types. For custom plugin schemas, the most 
 - type 1001: dynamic object where each key maps to an array of schema-driven objects
 - type 1002: dynamic object where each key maps to a single object (schema-driven)
 
-### Type mapping for nested types (1000/1001/1002 schema fields)
-
-For type `1000`, `1001`, and `1002` schema fields, the current dashboard mapping is:
-- `0` => string
-- `1` => string
-- `2` => number
-- `3` => boolean
-- `5` => array (tags)
-
 ㅤ
 
-## 5. New schema-driven types
+## 5. Schema-driven types
 ### Type 1000 (array of objects)
 Use this when users should add multiple objects with one fixed structure.
 
@@ -92,15 +83,33 @@ Use this when users should add multiple objects with one fixed structure.
   "dashboard_panels": {
     "type": 1000,
     "name": "Dashboard Panels",
-    "schema": {
-      "name": { "type": 0, "label": "Panel Name", "placeholder": "Welcome" },
+    "value_schema": {
+      "name": { "type": 0, "label": "Panel Name", "placeholder": "Welcome", "autocomplete": ["Welcome", "Rules"] },
       "channel_id": { "type": 0, "label": "Channel ID", "placeholder": "000000000000000000" },
-      "enabled": { "type": 3, "label": "Enabled" },
-      "tags": { "type": 5, "label": "Tags", "placeholder": "Type and press Enter" }
+      "enabled": { "type": 2, "label": "Enabled", "autocomplete": [true, false] },
+      "tags": { "type": 3, "label": "Tags", "placeholder": "Type and press Enter", "autocomplete": ["staff", "public"] }
     },
     "autocomplete": []
   }
 }
+```
+
+Data structure:
+```json5
+dashboard_panels: [
+  {
+    name: "Welcome",
+    channel_id: "000000000000000001",
+    enabled: true,
+    tags: ["public", "rules"]
+  },
+  {
+    name: "Staff",
+    channel_id: "000000000000000002",
+    enabled: false,
+    tags: ["staff"]
+  }
+]
 ```
 
 ### Type 1001 (dynamic object of arrays)
@@ -112,15 +121,41 @@ Use this when users should create named groups and each group contains an array 
     "type": 1001,
     "name": "Alert Rules",
     "value_schema": {
-      "schema": {
-        "role_id": { "type": 0, "label": "Role ID" },
-        "threshold": { "type": 2, "label": "Threshold" },
-        "enabled": { "type": 3, "label": "Enabled" },
-        "notes": { "type": 5, "label": "Notes" }
-      }
+      "role_id": { "type": 0, "label": "Role ID" },
+      "threshold": { "type": 1, "label": "Threshold", "autocomplete": [1, 3, 5, 10] },
+      "enabled": { "type": 2, "label": "Enabled", "autocomplete": [true, false] },
+      "notes": { "type": 3, "label": "Notes", "autocomplete": ["Escalate", "Soft warning"] }
     },
     "autocomplete": []
   }
+}
+```
+
+Data structure:
+```json5
+alert_rules: {
+  "moderation": [
+    {
+      role_id: "111111111111111111",
+      threshold: 3,
+      enabled: true,
+      notes: ["Escalate"]
+    },
+    {
+      role_id: "222222222222222222",
+      threshold: 5,
+      enabled: false,
+      notes: ["Soft warning"]
+    }
+  ],
+  "security": [
+    {
+      role_id: "333333333333333333",
+      threshold: 10,
+      enabled: true,
+      notes: ["Escalate", "Notify admin"]
+    }
+  ]
 }
 ```
 
@@ -133,12 +168,10 @@ Use this when users should create named groups and each group contains a single 
     "type": 1002,
     "name": "Service Configurations",
     "value_schema": {
-      "schema": {
-        "api_key": { "type": 0, "label": "API Key" },
-        "endpoint": { "type": 0, "label": "Endpoint URL" },
-        "timeout": { "type": 2, "label": "Timeout (ms)" },
-        "enabled": { "type": 3, "label": "Enabled" }
-      }
+      "api_key": { "type": 0, "label": "API Key" },
+      "endpoint": { "type": 0, "label": "Endpoint URL" },
+      "timeout": { "type": 1, "label": "Timeout (ms)", "autocomplete": [1000, 3000, 5000] },
+      "enabled": { "type": 2, "label": "Enabled", "autocomplete": [true, false] }
     }
   }
 }
