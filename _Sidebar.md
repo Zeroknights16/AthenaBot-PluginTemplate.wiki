@@ -6,6 +6,7 @@
 * [Handlers](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Creating-Handlers)
 * [MongoDB Models](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Creating-MongoDB-Models)
 * [Schedules](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Creating-Schedules)
+* [Custom Emojis](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Custom-Emojis)
 * [Rest API](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Rest-API)
 * [Dashboard Config Editor](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Dashboard-Config-Editor)
 * [Custom Dashboard Pages](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Creating-Dashboard-Pages)
