@@ -36,3 +36,10 @@ If the ID is invalid, the emoji will not be installed.
 `(!)` If your emoji ID matches an emoji ID from another plugin, your emoji will be skipped and not installed.
 
 To avoid collisions with other plugin developers, always use long numeric IDs.
+
+ㅤ
+
+## 5. Using Your Uploaded Emojis
+After uploading your custom emojis, refer to the [Emoji API documentation](https://github.com/Zeroknights16/AthenaBot-PluginTemplate/wiki/Emojis) to learn how to use them in embeds, buttons, and messages.
+
+When using the placeholder format ``%custom_emoji_<number>%``, the `<number>` is the chosen ID from your emoji filename (`<id>.png`).
