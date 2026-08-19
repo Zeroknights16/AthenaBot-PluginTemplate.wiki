@@ -1,1 +1,1 @@
-t
+This page explains how to install custom emojis for your plugins.
