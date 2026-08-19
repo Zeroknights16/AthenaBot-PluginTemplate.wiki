@@ -2,22 +2,17 @@ This page explains how to add custom emojis for your **AthenaBot plugin**.
 
 ---
 ## 1. Emoji Folder
-Upload your emoji files to:
-
-`/plugins/<plugin_name>/src/emojis/`
-
+Upload your emoji files to: `/plugins/<plugin_name>/src/emojis/`.
 Only files in this folder are considered for plugin emoji installation.
 
 ㅤ
 
 ## 2. Required File Format
-Only `.png` files are supported.
+`(!)` Only `.png` files are supported.
 
-Every emoji file name must follow this format:
+Every emoji file name **must follow** this format: `<id>.png`
 
-`<id>.png`
-
-Examples:
+**Examples:**
 * `10001.png`
 * `902344551.png`
 * `748203994512.png`
