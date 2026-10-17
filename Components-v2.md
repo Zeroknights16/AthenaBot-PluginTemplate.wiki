@@ -57,6 +57,8 @@ The four parameters are:
 * `guild`: The Discord guild instance, or `null`.
 * `user`: The Discord user or member instance, or `null`.
 
+ㅤ
+
 The official component object is **not validated** by `resolveComponent()`. It is only copied and resolved. Discord validates the resulting object when the message is sent. The function also does not add the Components V2 message flag; add the flag to the Discord reply or send call yourself.
 
 For multiple top-level components, resolve each component:
@@ -116,6 +118,8 @@ The custom format has a top-level `components` array. Supported component types 
 * `separator`
 
 > **Warning:** The custom JSON format only supports URL buttons. It does not support interactive buttons with custom IDs or other action-row items that are not URL buttons. Use the official Discord JSON format with `.resolveComponent()` when you need those components.
+
+ㅤ
 
 #### Container
 
