@@ -115,6 +115,8 @@ The custom format has a top-level `components` array. Supported component types 
 * `media-gallery`
 * `separator`
 
+> **Warning:** The custom JSON format only supports URL buttons. It does not support interactive buttons with custom IDs or other action-row items that are not URL buttons. Use the official Discord JSON format with `.resolveComponent()` when you need those components.
+
 #### Container
 
 ```js
@@ -220,6 +222,38 @@ if (components.valid === false) {
 
 await interaction.reply({ components, flags: MessageFlags.IsComponentsV2 });
 ```
+
+The top-level `components` array can contain multiple component objects. For example, a message can contain two separate containers:
+
+```js
+const componentConfiguration = {
+     components: [
+          {
+               type: 'container',
+               components: [
+                    {
+                         type: 'text',
+                         content: 'This is the first component.',
+                    },
+               ],
+          },
+          {
+               type: 'container',
+               components: [
+                    {
+                         type: 'text',
+                         content: 'This is the second component.',
+                    },
+               ],
+          },
+     ],
+};
+
+const components = this.heart.core.util.discord.resolveComponents(componentConfiguration, {}, interaction.guild, interaction.user,);
+await interaction.reply({ components, flags: MessageFlags.IsComponentsV2 });
+```
+
+Each object in the top-level array is validated and converted independently, and the returned array can be passed directly to Discord.
 
 On success, the function returns an array containing official Discord component JSON objects. It returns only the components; it does not return the `MessageFlags.IsComponentsV2` flag.
 
