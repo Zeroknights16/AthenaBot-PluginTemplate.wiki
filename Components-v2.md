@@ -69,6 +69,8 @@ const components = componentList.map(component =>
 await interaction.reply({ components, flags: MessageFlags.IsComponentsV2 });
 ```
 
+ㅤ
+
 ### Custom Components V2 JSON
 
 Athena also provides a custom JSON format. It uses readable string names instead of Discord's numeric type values and is validated before it is converted into Discord component JSON.
@@ -252,6 +254,8 @@ When validation fails, it returns:
 If the configuration is invalid, do not send the result to Discord. Check `valid === false` before using it.
 
 The custom configuration is validated for supported keys, component types, required properties, array sizes, text lengths, URLs, colors, and accessory types. Placeholder values are resolved before validation. For example, `%website_url%` must resolve to a valid `http://` or `https://` URL before `.resolveComponents()` is called.
+
+ㅤ
 
 ### Default Placeholders
 
