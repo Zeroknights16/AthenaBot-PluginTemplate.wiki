@@ -210,33 +210,15 @@ const placeholders = {
      'website_url': 'https://example.com',
 };
 
-const components = this.heart.core.util.discord.resolveComponents(
-     componentConfiguration,
-     placeholders,
-     interaction.guild,
-     interaction.user,
-);
+const components = this.heart.core.util.discord.resolveComponents(componentConfiguration, placeholders, interaction.guild, interaction.user);
 
 if (components.valid === false) {
-     this.heart.core.console.log(
-          this.heart.core.console.type.warn,
-          components.errors.join('\n'),
-     );
+     this.heart.core.console.log(this.heart.core.console.type.warn, components.errors.join('\n'));
      return;
 }
 
-await interaction.reply({
-     components,
-     flags: MessageFlags.IsComponentsV2,
-});
+await interaction.reply({ components, flags: MessageFlags.IsComponentsV2 });
 ```
-
-`.resolveComponents()` performs these steps:
-
-1. Resolves placeholders in the custom configuration.
-2. Validates the resolved configuration.
-3. Converts valid custom components into official Discord component JSON.
-4. Resolves the resulting official JSON one more time.
 
 On success, the function returns an array containing official Discord component JSON objects. It returns only the components; it does not return the `MessageFlags.IsComponentsV2` flag.
 
