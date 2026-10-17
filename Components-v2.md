@@ -201,6 +201,8 @@ Media galleries contain one to ten image items.
 }
 ```
 
+ㅤ
+
 ### Resolving and Validating Custom Components
 
 Use `.resolveComponents()` for the custom format:
