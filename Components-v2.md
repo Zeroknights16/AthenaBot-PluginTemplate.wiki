@@ -236,7 +236,7 @@ When validation fails, it returns:
 
 If the configuration is invalid, do not send the result to Discord. Check `valid === false` before using it.
 
-The custom configuration is validated for supported keys, component types, required properties, array sizes, text lengths, URLs, colors, and accessory types. Placeholder values are resolved before validation. For example, `%website_url%` must resolve to a valid `http://` or `https://` URL before `.resolveComponents()` is called.
+The custom configuration is validated for supported keys, component types, required properties, array sizes, text lengths, URLs, colors, and accessory types. Placeholder values are resolved before validation.
 
 ㅤ
 
