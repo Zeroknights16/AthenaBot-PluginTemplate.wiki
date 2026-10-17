@@ -9,6 +9,8 @@ Components V2 messages can be created in two ways:
 
 Both formats support Athena placeholders. The important difference is that the official JSON format is only resolved, while the custom format is resolved, validated, and converted into Discord component JSON.
 
+ㅤ
+
 ### Discord's Official Component JSON
 
 Discord's official component format uses numeric component type values:
