@@ -21,7 +21,7 @@ const component = {
      components: [
           {
                type: 10, // Text Display
-               content: 'Hello %user_mention%!',
+               content: 'Hello %user_mention%! We are testing our %test% & %userId% placeholder!',
           },
           {
                type: 1, // Action Row
@@ -42,20 +42,12 @@ Use `.resolveComponent()` to resolve placeholders in an official Discord compone
 
 ```js
 const placeholders = {
-     'server_name': interaction.guild.name,
-};
+     'test': 'Placeholder 1',
+     'userId': interaction.user.id,
+}
 
-const components = this.heart.core.util.discord.resolveComponent(
-     component,
-     placeholders,
-     interaction.guild,
-     interaction.user,
-);
-
-await interaction.reply({
-     components: [components],
-     flags: MessageFlags.IsComponentsV2,
-});
+const components = this.heart.core.util.discord.resolveComponent(component, placeholders, interaction.guild, interaction.user);
+await interaction.reply({ components: [components], flags: MessageFlags.IsComponentsV2 });
 ```
 
 The four parameters are:
