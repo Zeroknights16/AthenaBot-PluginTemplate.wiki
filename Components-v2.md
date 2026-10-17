@@ -213,7 +213,6 @@ const placeholders = {
 };
 
 const components = this.heart.core.util.discord.resolveComponents(componentConfiguration, placeholders, interaction.guild, interaction.user);
-
 if (components.valid === false) {
      this.heart.core.console.log(this.heart.core.console.type.warn, components.errors.join('\n'));
      return;
